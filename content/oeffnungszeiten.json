@@ -1,0 +1,12 @@
+{
+  "tage": [
+    { "tag": "Montag", "von": "17:30", "bis": "23:00" },
+    { "tag": "Dienstag", "von": "17:30", "bis": "23:00" },
+    { "tag": "Mittwoch", "von": "17:30", "bis": "23:00" },
+    { "tag": "Donnerstag", "von": "17:30", "bis": "23:00" },
+    { "tag": "Freitag", "von": "17:30", "bis": "24:00" },
+    { "tag": "Samstag", "von": "17:30", "bis": "24:00" },
+    { "tag": "Sonntag", "von": "17:30", "bis": "23:00" }
+  ],
+  "hinweis": "Kein Ruhetag."
+}

@@ -1,0 +1,35 @@
+<!--meta {"title":"Speisekarte & Getränkekarte | Schatzi's Backnang","description":"Die komplette Karte von Schatzi's in Backnang: Steaks, Burger, Fingerfood, Salate, Cocktails, Bier, Wein und Whiskey. Alle Preise und Allergene auf einen Blick."} -->
+<!doctype html>
+<html lang="de">
+<head>
+<!--HEAD-->
+</head>
+<body>
+<!--HEADER-->
+<main id="inhalt">
+<div class="page-head"><div class="wrap">
+  <p class="eyebrow">Schatzi's Backnang</p>
+  <h1>Speisekarte &amp; Getränke</h1>
+  <p>Steaks, Burger, Fingerfood und Backnangs bestsortierte Bar. Alle Preise in Euro inklusive Mehrwertsteuer und Service. {{stand}}.</p>
+  <a class="pdf-link" href="assets/schatzis-karte.pdf" download>Karte als PDF herunterladen</a>
+</div></div>
+
+<div class="bereiche"><div class="wrap">
+  <ul class="chips" role="tablist" aria-label="Bereiche der Karte" id="bereiche">{{{bereicheTabs}}}</ul>
+</div></div>
+
+<div class="wrap" id="karte">
+{{{karteFullHtml}}}
+<noscript><p>Für die Tabs braucht diese Seite JavaScript. Alle Bereiche stehen hier untereinander, oder laden Sie die Karte als PDF herunter.</p></noscript>
+</div>
+
+<section class="legend" id="legende" aria-labelledby="legende-h"><div class="wrap">
+  <h2 id="legende-h">Allergene &amp; Zusatzstoffe</h2>
+  <p>Hinter den Gerichten stehen Zusatzstoffe (Zahlen) und Allergene (Buchstaben). Weitere Informationen gibt es in der gesonderten Allergen-Karte im Restaurant, fragen Sie gern unser Team.</p>
+  {{{legendeHtml}}}
+  <p><a class="pdf-link" href="assets/schatzis-karte.pdf" download>Karte als PDF herunterladen</a> · <a href="index.html#reservieren">Tisch reservieren</a></p>
+</div></section>
+</main>
+<!--FOOTER-->
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "titel": "Unsere Aktionen",
+  "aktionen": [
+    {
+      "aktiv": true,
+      "kicker": "Täglich außer montags · 17:30 – 19:00",
+      "titel": "Happy Hour",
+      "text": "Alle Schatzi's-Cocktails für 6 €.",
+      "klein": ""
+    },
+    {
+      "aktiv": true,
+      "kicker": "Jeden Montag",
+      "titel": "Dinner & Cinema",
+      "text": "Gratis-Kinokarte fürs Universum Kino. So geht's: Tisch reservieren (bis 30 Personen), Essen bis 19 Uhr bestellen, Speisen ab 19 € pro Person.",
+      "klein": ""
+    },
+    {
+      "aktiv": true,
+      "kicker": "Das Geschenk",
+      "titel": "Gutscheine",
+      "text": "Schatzi's-Gutscheine gibt es direkt bei uns im Restaurant.",
+      "klein": ""
+    }
+  ]
+}

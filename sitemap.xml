@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DEMO: Adresse beim Livegang auf die echte Domain ändern -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hannes0777.github.io/schatzis/</loc></url>
+  <url><loc>https://hannes0777.github.io/schatzis/speisekarte.html</loc></url>
+  <url><loc>https://hannes0777.github.io/schatzis/impressum.html</loc></url>
+  <url><loc>https://hannes0777.github.io/schatzis/datenschutz.html</loc></url>
+</urlset>

@@ -1,0 +1,110 @@
+<!--meta {"title":"Schatzi's Backnang – American Restaurant, Steaks, Burger & Cocktails","description":"American Restaurant in Backnang: Steaks, Burger, Fingerfood und Cocktails direkt neben dem Universum Kino. Jetzt Tisch reservieren oder 07191 32 79 10 anrufen."} -->
+<!doctype html>
+<html lang="de">
+<head>
+<!--HEAD-->
+<script type="application/ld+json">
+{{{jsonld}}}
+</script>
+</head>
+<body>
+<!--HEADER-->
+<main id="inhalt">
+
+<section class="wrap hero" aria-labelledby="hero-h">
+  <div class="hero-text">
+    <p class="eyebrow">{{s.hero_eyebrow}}</p>
+    <h1 id="hero-h">{{s.hero_titel}}</h1>
+    <p class="lead">{{s.hero_text}}</p>
+    <div class="btn-row">
+      <a class="btn btn-red" href="#reservieren">Tisch reservieren</a>
+      <a class="btn btn-line" href="speisekarte.html">Zur Speisekarte</a>
+    </div>
+    <p class="hero-note">{{s.hero_hinweis}}</p>
+    <p class="open-now" id="open-now" aria-live="polite" data-hours="{{{hoursJson}}}"></p>
+  </div>
+  <figure class="hero-photo"><img src="{{s.hero_bild}}" alt="{{s.hero_bild_alt}}" width="700" height="469" fetchpriority="high"></figure>
+</section>
+
+<section class="aktionen" id="aktionen" aria-labelledby="aktionen-h">
+  <div class="wrap">
+    <h2 id="aktionen-h">{{aktionen.titel}}</h2>
+    <div class="cards">
+{{{aktionenHtml}}}
+    </div>
+  </div>
+</section>
+
+<section class="wrap welcome" aria-labelledby="willkommen-h">
+  <div>
+    <h2 class="section-title" id="willkommen-h">{{s.willkommen_titel}}</h2>
+    {{{s.willkommen_html}}}
+    <p class="sign">„{{s.willkommen_gruss}}“</p>
+  </div>
+  <ul class="gallery" aria-label="Fotos aus dem Schatzi's">
+{{{galerie}}}
+  </ul>
+</section>
+
+<section class="wrap karte-section" id="karte" aria-labelledby="karte-h">
+  <h2 class="section-title red" id="karte-h">{{s.karte_titel}}</h2>
+  <p class="sub">{{s.karte_text}}</p>
+  <div id="auszug">
+{{{auszugHtml}}}
+  </div>
+  <a class="more" href="speisekarte.html">Ganze Speise- &amp; Getränkekarte ansehen →</a>
+</section>
+
+<div class="checker" aria-hidden="true"></div>
+<section class="reserve" id="reservieren" aria-labelledby="res-h">
+  <div class="wrap">
+    <div class="reserve-info">
+      <h2 class="section-title" id="res-h">{{s.reservieren_titel}}</h2>
+      <p>{{s.reservieren_text}}</p>
+      <h3>Öffnungszeiten</h3>
+      <p class="hours" style="margin:0">{{{hoursHtml}}}</p>
+      <p style="margin:20px 0 0;line-height:1.7">Lieber anrufen? <a href="tel:{{telHref}}" style="font-weight:800">{{kontakt.telefon}}</a></p>
+    </div>
+    <!-- DEMO: Die Anfrage geht an den Cloudflare Worker "contact-form-schatzis" (Workers/contact-form-workers/schatzis).
+         Die Empfänger-Adresse steht NICHT hier, sondern im Worker-Secret TO_EMAIL (aktuell webdesignehmann@gmail.com).
+         Beim Livegang dort auf die Adresse des Restaurants umstellen: echo -n "info@schatzis.de" | npx wrangler secret put TO_EMAIL -->
+    <form class="form" id="contact-form" action="{{formWorker}}" method="post" novalidate data-endpoint="{{formWorker}}">
+      <label class="field">Name<input type="text" name="name" autocomplete="name" required><span class="err" aria-live="polite"></span></label>
+      <label class="field">Telefon<input type="tel" name="telefon" autocomplete="tel" required><span class="err" aria-live="polite"></span></label>
+      <label class="field">Datum<input type="date" name="datum" required><span class="err" aria-live="polite"></span></label>
+      <label class="field">Uhrzeit<input type="time" name="uhrzeit" required><span class="err" aria-live="polite"></span></label>
+      <label class="field">Personen<input type="number" name="personen" min="1" max="30" inputmode="numeric" required><span class="err" aria-live="polite"></span></label>
+      <label class="field">E-Mail<input type="email" name="email" autocomplete="email" required><span class="err" aria-live="polite"></span></label>
+      <label class="check"><input type="checkbox" name="kinomontag" value="ja"><span>Kino-Montag: Gratis-Kinokarte dazu<small>Nur montags. Bestellung bis 19 Uhr, Speisen ab 19 € pro Person.</small></span></label>
+      <label class="check"><input type="checkbox" name="datenschutz" value="ja" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden.</span></label>
+      <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="form-msg" id="form-msg" role="status" hidden></p>
+      <button class="btn btn-red" type="submit">Reservierung anfragen</button>
+      <p class="form-note">Das ist eine Anfrage, noch keine Bestätigung. Wir melden uns bei Ihnen.</p>
+    </form>
+  </div>
+</section>
+
+<section class="wrap find" id="anfahrt" aria-labelledby="anfahrt-h">
+  <div class="find-text">
+    <h2 class="section-title" id="anfahrt-h">{{s.anfahrt_titel}}</h2>
+    <p class="addr">{{kontakt.strasse}}, {{kontakt.plz_ort}}</p>
+    <p>{{kontakt.lage}}</p>
+    <p><b>Parken:</b> {{kontakt.parken}}</p>
+    <p><b>Bus:</b> {{kontakt.bus}}</p>
+    <p class="fine">{{kontakt.zahlung}}</p>
+    <p><a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination={{mapsQuery}}" target="_blank" rel="noopener">Route planen</a></p>
+  </div>
+  <div class="map" id="map" data-src="https://www.google.com/maps?q={{mapsQuery}}&amp;output=embed">
+    <div class="map-ask">
+      <p class="addr">{{kontakt.strasse}}<br>{{kontakt.plz_ort}}</p>
+      <button class="btn btn-red" type="button" id="map-load">Karte laden</button>
+      <p class="small">Mit dem Klick wird eine Karte von Google Maps geladen. Dabei werden Daten an Google übertragen (siehe <a href="datenschutz.html#maps">Datenschutz</a>).</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<!--FOOTER-->
+</body>
+</html>

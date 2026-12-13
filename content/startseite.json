@@ -1,0 +1,27 @@
+{
+  "hero_eyebrow": "American Diner · Backnang",
+  "hero_titel": "Amerika liegt in Backnang",
+  "hero_text": "Steaks, Burger und Cocktails im amerikanischen Diner-Ambiente, direkt neben dem Universum Kino. Please wait to be seated: Wir bringen Sie persönlich an Ihren Tisch.",
+  "hero_hinweis": "Täglich ab 17:30 Uhr geöffnet · kein Ruhetag",
+  "hero_bild": "assets/img/sitzbaenke-ecke-barhocker.webp",
+  "hero_bild_alt": "Rote, gepolsterte Sitzbänke und Barhocker vor einer Ziegelwand mit amerikanischen Blechschildern im Schatzi's",
+  "willkommen_titel": "Willkommen im Schatzi's",
+  "willkommen_text": "Kalifornien, San Francisco und ganz nah die sanften Hügel des Napa Valley: ein Melting Point zahlreicher kultureller Einflüsse. Schatzi's bringt dieses Lebensgefühl nach Backnang, in ein spannend eingerichtetes Restaurant mit entspannter Atmosphäre.\n\nProbieren Sie ungewöhnliche Kreationen der fabelhaften Cross-Culture-Küche, „solide“ Steaks und unsere klassischen Hamburger. Dazu genießt man idealerweise unsere Auswahl der kalifornischen Weinwelt.\n\nHeute keinen großen Hunger? Dann genießen Sie einfach die tolle Atmosphäre an Backnangs bestsortierter Bar. Unsere Barkeeper erfüllen (fast) jeden Wunsch.",
+  "willkommen_gruss": "Enjoy your stay!",
+  "galerie": [
+    { "bild": "assets/img/sitzbaenke-jefferson-street.webp", "alt": "Sitzbänke und Tische vor der Ziegelwand mit dem Straßenschild Jefferson St." },
+    { "bild": "assets/img/bar-blaue-deckenleuchte.webp", "alt": "Die lange Theke mit Barhockern unter einer blau leuchtenden Deckenlampe" },
+    { "bild": "assets/img/burger-wedges.webp", "alt": "Burger mit Western Potatoes und Salat auf einem Teller" },
+    { "bild": "assets/img/flaschen-hinterleuchtet.webp", "alt": "Hinterleuchtete Spirituosenflaschen hinter der Bar" },
+    { "bild": "assets/img/quesadilla-bar.webp", "alt": "Quesadilla mit Salat und Sour Cream auf der Theke" },
+    { "bild": "assets/img/waehlscheibentelefon.webp", "alt": "Altes Wählscheibentelefon im Lokal" },
+    { "bild": "assets/img/dessert-schokolade.webp", "alt": "Schokoladendessert mit Eis, Brownie, Erdbeeren und Sahne" },
+    { "bild": "assets/img/gedeckte-tische.webp", "alt": "Gedeckte Tische mit Servietten im Restaurant" }
+  ],
+  "karte_titel": "Speisekarte",
+  "karte_text": "Ein Auszug. Die ganze Speise- und Getränkekarte gibt es auf der Speisekarten-Seite.",
+  "auszug_reiter": ["Steaks & Burger", "Fingerfood", "Cocktails", "Salads"],
+  "reservieren_titel": "Tisch reservieren",
+  "reservieren_text": "Bitte reservieren Sie mindestens 24 Stunden vor Ihrem Besuch. Für den Kino-Montag einfach das Häkchen setzen.",
+  "anfahrt_titel": "So finden Sie uns"
+}

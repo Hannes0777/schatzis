@@ -1,0 +1,205 @@
+# Sveltia CMS für Schatzi's Backnang. Bearbeitet werden die JSON-Dateien im Ordner /content/.
+# Nach jedem Speichern baut GitHub die Seite neu (dauert ca. 1 Minute).
+# Login: eigener Cloudflare-Worker (cms-auth-schatzis), E-Mail + Passwort, kein GitHub-Konto nötig.
+backend:
+  name: github
+  repo: Hannes0777/schatzis
+  branch: main
+  base_url: https://cms-auth-schatzis.ehmann-hannes07.workers.dev
+
+media_folder: assets/img
+public_folder: assets/img
+
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+
+locale: de
+
+collections:
+  # ------------------------------------------------------------
+  - name: karte
+    label: "🍽️ Speisekarte"
+    files:
+      - name: karte
+        label: "Speisekarte (Kategorien und Gerichte)"
+        file: content/karte.json
+        description: "Alle Gerichte und Getränke. Oben die Kategorie suchen, aufklappen, Gericht ändern. Neue Gerichte unten in der Kategorie mit 'Gericht hinzufügen'."
+        fields:
+          - { name: stand, label: "Stand der Karte (steht über der Karte)", widget: string, hint: "Zum Beispiel: Stand der Karte: 30.11.2026" }
+          - { name: bereiche, label: "Bereiche", widget: hidden }
+          - name: kategorien
+            label: "Kategorien"
+            label_singular: "Kategorie"
+            widget: list
+            collapsed: true
+            summary: "{{fields.name}} ({{fields.bereich}})"
+            hint: "Reihenfolge per Ziehen ändern. Eine Kategorie ausblenden: bei 'Sichtbar' den Schalter ausschalten."
+            fields:
+              - { name: id, label: "Kennung", widget: hidden, required: false }
+              - { name: name, label: "Name der Kategorie", widget: string }
+              - name: bereich
+                label: "Reiter auf der Speisekarte"
+                widget: select
+                options:
+                  - { label: "Speisen", value: speisen }
+                  - { label: "Getränke", value: getraenke }
+                  - { label: "Cocktails", value: cocktails }
+                  - { label: "Whiskey & Spirituosen", value: spirituosen }
+              - { name: hinweis, label: "Hinweistext unter der Überschrift (optional)", widget: text, required: false }
+              - { name: sichtbar, label: "Sichtbar", widget: boolean, default: true }
+              - name: gerichte
+                label: "Gerichte und Getränke"
+                label_singular: "Gericht"
+                widget: list
+                collapsed: true
+                summary: "{{fields.name}}"
+                add_to_top: false
+                fields:
+                  - { name: name, label: "Name", widget: string }
+                  - { name: beschreibung, label: "Beschreibung (optional)", widget: text, required: false }
+                  - name: preise
+                    label: "Preis"
+                    label_singular: "Preis"
+                    widget: list
+                    min: 1
+                    hint: "Normalerweise ein Preis. Mehrere Größen (z. B. 0,3 l und 0,5 l): einfach weiteren Preis hinzufügen und die Größe als Bezeichnung eintragen."
+                    summary: "{{fields.label}} {{fields.preis}}"
+                    fields:
+                      - { name: label, label: "Bezeichnung (z. B. 0,3 l, nur bei mehreren Preisen)", widget: string, required: false }
+                      - { name: preis, label: "Preis in Euro (z. B. 12,90)", widget: string, pattern: ['^[0-9]+(,[0-9]{1,2})?$', "Bitte nur Zahlen mit Komma, z. B. 12,90"] }
+                  - { name: zusatzstoffe, label: "Zusatzstoffe (Zahlen, z. B. 1,3,7)", widget: string, required: false }
+                  - { name: allergene, label: "Allergene (Buchstaben, z. B. A,C,G)", widget: string, required: false }
+                  - { name: gruppe, label: "Zwischenüberschrift (optional, z. B. Scotch Whisky)", widget: string, required: false, hint: "Gerichte mit gleicher Zwischenüberschrift müssen direkt untereinander stehen." }
+                  - { name: verfuegbar, label: "Aktuell verfügbar", widget: boolean, default: true, hint: "Ausschalten, wenn es das Gericht gerade nicht gibt. Es erscheint dann durchgestrichen mit dem Hinweis 'aktuell nicht verfügbar'." }
+                  - name: auszug
+                    label: "Auf der Startseite zeigen unter (optional)"
+                    widget: select
+                    required: false
+                    options: ["Steaks & Burger", "Fingerfood", "Cocktails", "Salads"]
+                    hint: "Nur wenige Gerichte pro Reiter wählen, am besten vier."
+          - name: legende
+            label: "Legende (Allergene und Zusatzstoffe)"
+            widget: object
+            collapsed: true
+            fields:
+              - name: allergene
+                label: "Allergene"
+                widget: list
+                summary: "{{fields.kuerzel}}: {{fields.text}}"
+                fields:
+                  - { name: kuerzel, label: "Buchstabe", widget: string }
+                  - { name: text, label: "Bedeutung", widget: string }
+              - name: zusatzstoffe
+                label: "Zusatzstoffe"
+                widget: list
+                summary: "{{fields.nummer}}: {{fields.text}}"
+                fields:
+                  - { name: nummer, label: "Zahl", widget: string }
+                  - { name: text, label: "Bedeutung", widget: string }
+              - { name: hinweis, label: "Hinweis unter der Legende", widget: text, required: false }
+
+  # ------------------------------------------------------------
+  - name: aktionen
+    label: "🎉 Aktionen"
+    files:
+      - name: aktionen
+        label: "Aktionen (Happy Hour, Dinner & Cinema, Gutscheine)"
+        file: content/aktionen.json
+        description: "Die farbigen Karten auf der Startseite. Neue Aktion: 'Aktion hinzufügen'. Zum Ausblenden den Schalter 'Anzeigen' ausschalten."
+        fields:
+          - { name: titel, label: "Überschrift des Bereichs", widget: string }
+          - name: aktionen
+            label: "Aktionen"
+            label_singular: "Aktion"
+            widget: list
+            summary: "{{fields.titel}}"
+            fields:
+              - { name: aktiv, label: "Anzeigen", widget: boolean, default: true }
+              - { name: kicker, label: "Kleine Zeile oben (z. B. Jeden Montag)", widget: string, required: false }
+              - { name: titel, label: "Titel", widget: string }
+              - { name: text, label: "Text", widget: text, required: false }
+              - { name: klein, label: "Kleingedrucktes (optional)", widget: string, required: false }
+
+  # ------------------------------------------------------------
+  - name: zeiten
+    label: "🕘 Öffnungszeiten & Hinweis"
+    files:
+      - name: oeffnungszeiten
+        label: "Öffnungszeiten"
+        file: content/oeffnungszeiten.json
+        description: "Erscheint bei 'Tisch reservieren' und steuert die Anzeige 'Jetzt geöffnet' im Startbild. Ruhetag: Von und Bis leer lassen. Nach Mitternacht: 24:00 eintragen."
+        fields:
+          - name: tage
+            label: "Wochentage"
+            widget: list
+            min: 7
+            max: 7
+            hint: "Genau sieben Einträge, Montag bis Sonntag. Reihenfolge nicht ändern."
+            summary: "{{fields.tag}}: {{fields.von}} – {{fields.bis}}"
+            fields:
+              - { name: tag, label: "Tag", widget: select, options: [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag] }
+              - { name: von, label: "Von (z. B. 17:30)", widget: string, required: false, pattern: ['^([01]?[0-9]|2[0-4]):[0-5][0-9]$', "Bitte so eintragen: 17:30"] }
+              - { name: bis, label: "Bis (z. B. 23:00 oder 24:00)", widget: string, required: false, pattern: ['^([01]?[0-9]|2[0-4]):[0-5][0-9]$', "Bitte so eintragen: 23:00"] }
+          - { name: hinweis, label: "Zusatz (z. B. Kein Ruhetag)", widget: string, required: false }
+      - name: banner
+        label: "Hinweisbanner (ganz oben auf der Seite)"
+        file: content/banner.json
+        description: "Zum Beispiel für Feiertage oder Betriebsferien. Schalter an: Banner erscheint auf allen Seiten. Schalter aus: Banner ist weg."
+        fields:
+          - { name: aktiv, label: "Banner anzeigen", widget: boolean, default: false }
+          - { name: text, label: "Text (kurz halten)", widget: string }
+
+  # ------------------------------------------------------------
+  - name: startseite
+    label: "🏠 Startseite (Texte & Bilder)"
+    files:
+      - name: startseite
+        label: "Texte und Bilder der Startseite"
+        file: content/startseite.json
+        fields:
+          - { name: hero_eyebrow, label: "Kleine Zeile über der Überschrift", widget: string }
+          - { name: hero_titel, label: "Große Überschrift", widget: string }
+          - { name: hero_text, label: "Einleitung", widget: text }
+          - { name: hero_hinweis, label: "Zeile unter den Knöpfen", widget: string }
+          - { name: hero_bild, label: "Großes Foto neben der Überschrift", widget: image, hint: "Querformat, mindestens 1200 Pixel breit." }
+          - { name: hero_bild_alt, label: "Bildbeschreibung (für Sehbehinderte und Google)", widget: string }
+          - { name: willkommen_titel, label: "Überschrift 'Willkommen'", widget: string }
+          - { name: willkommen_text, label: "Willkommenstext", widget: text, hint: "Leerzeile = neuer Absatz." }
+          - { name: willkommen_gruss, label: "Schlusswort (z. B. Enjoy your stay!)", widget: string }
+          - name: galerie
+            label: "Galerie (Fotos aus dem Lokal)"
+            label_singular: "Foto"
+            widget: list
+            summary: "{{fields.alt}}"
+            hint: "Das erste Foto wird groß gezeigt. Am besten 8 Fotos."
+            fields:
+              - { name: bild, label: "Foto", widget: image }
+              - { name: alt, label: "Bildbeschreibung (was ist zu sehen?)", widget: string }
+          - { name: karte_titel, label: "Überschrift Speisekarte (Auszug)", widget: string }
+          - { name: karte_text, label: "Text unter der Überschrift", widget: string }
+          - { name: auszug_reiter, label: "Reiter im Speisekarten-Auszug", widget: list, field: { name: reiter, label: "Reiter", widget: string }, hint: "Muss zu den Namen passen, die bei den Gerichten unter 'Auf der Startseite zeigen' gewählt werden. Nur ändern, wenn nötig." }
+          - { name: reservieren_titel, label: "Überschrift Reservierung", widget: string }
+          - { name: reservieren_text, label: "Text Reservierung", widget: text }
+          - { name: anfahrt_titel, label: "Überschrift Anfahrt", widget: string }
+
+  # ------------------------------------------------------------
+  - name: kontakt
+    label: "📞 Kontaktdaten"
+    files:
+      - name: kontakt
+        label: "Telefon, E-Mail, Adresse"
+        file: content/kontakt.json
+        description: "Erscheint überall auf der Seite (Kopf, Reservierung, Anfahrt, Fuß, Impressum). Die Reservierungs-E-Mails gehen an die Adresse, die im technischen Formular-Dienst hinterlegt ist, nicht an diese hier."
+        fields:
+          - { name: name, label: "Name", widget: string }
+          - { name: strasse, label: "Straße und Hausnummer", widget: string }
+          - { name: plz_ort, label: "PLZ und Ort", widget: string }
+          - { name: telefon, label: "Telefon", widget: string }
+          - { name: email, label: "E-Mail", widget: string }
+          - { name: lage, label: "Lage (z. B. neben dem Kino)", widget: string }
+          - { name: parken, label: "Parken", widget: string }
+          - { name: bus, label: "Bus", widget: string }
+          - { name: zahlung, label: "Zahlung / Barrierefreiheit", widget: string }
+          - { name: facebook, label: "Facebook-Adresse", widget: string, required: false }

@@ -1,0 +1,6 @@
+# DEMO: solange das eine Demo ist, steht auf jeder Seite noindex. Beim Livegang Sitemap-Adresse auf die echte Domain ändern.
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://hannes0777.github.io/schatzis/sitemap.xml

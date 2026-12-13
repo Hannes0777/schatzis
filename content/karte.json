@@ -1,0 +1,4166 @@
+{
+  "stand": "Stand der Karte: 30.11.2026",
+  "bereiche": [
+    {
+      "id": "speisen",
+      "name": "Speisen"
+    },
+    {
+      "id": "getraenke",
+      "name": "Getränke"
+    },
+    {
+      "id": "cocktails",
+      "name": "Cocktails"
+    },
+    {
+      "id": "spirituosen",
+      "name": "Whiskey & Spirituosen"
+    }
+  ],
+  "kategorien": [
+    {
+      "id": "fingerfood",
+      "name": "Fingerfood",
+      "bereich": "speisen",
+      "hinweis": "\"Ideal als Snack zum Glas Wein, einem eiskalten Pils vom Fass, Ihrem Lieblingscocktail – oder auch als Vorspeise.\"",
+      "gerichte": [
+        {
+          "name": "Bruschetta",
+          "beschreibung": "Geröstete Weißbrotscheiben mit Tomaten- und Gurkenwürfeln, Knoblauchöl und Basilikum",
+          "preise": [
+            {
+              "label": "",
+              "preis": "6,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "A,C,G",
+          "verfuegbar": true,
+          "auszug": "Fingerfood"
+        },
+        {
+          "name": "Mozzarellasticks",
+          "beschreibung": "In knuspriger Panade mit BBQ-Dip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,00"
+            }
+          ],
+          "zusatzstoffe": "1,7",
+          "allergene": "A,G",
+          "verfuegbar": true,
+          "auszug": "Fingerfood"
+        },
+        {
+          "name": "Taquitos de Pavo",
+          "beschreibung": "Tortillaröllchen mit Putenbrustfüllung dazu BBQ-Dip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,C,G",
+          "verfuegbar": true
+        },
+        {
+          "name": "Chicken Nuggets",
+          "beschreibung": "Mit dreierlei Dips: BBQ, Mayo und Sweet Chili",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "1,6,7",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "BBQ Chicken Wings",
+          "beschreibung": "Marinierte Hähnchenflügel mit Knoblauchbrot und BBQ-Dip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "6,7",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true,
+          "auszug": "Fingerfood"
+        },
+        {
+          "name": "Western Potatoes / Pommes / Süßkartoffelpommes",
+          "beschreibung": "Im Korb mit Sour Cream und BBQ Dip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "6,50"
+            }
+          ],
+          "zusatzstoffe": "1,2,6,7",
+          "allergene": "A,C,G,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Appetizer Selection",
+          "beschreibung": "Butterflyshrimps, Mozzarellasticks, Chickenwings und Mini Frühlingsrollen mit Chili-, Avocado- und BBQ Dip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,4,5,6",
+          "allergene": "A,B,G,F",
+          "verfuegbar": true,
+          "auszug": "Fingerfood"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "name": "Soup",
+      "bereich": "speisen",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Kokossuppe mit Huhn",
+          "beschreibung": "Mit Curry, Zitronengras & Chili",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "2,3,7",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Kürbissuppe",
+          "beschreibung": "Vom Hokkaido Kürbis mit Weißbrot",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "A,G,C",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tomatencremesuppe",
+          "beschreibung": "Mit Croûtons",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1,3",
+          "allergene": "A,C,G",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "name": "Salads",
+      "bereich": "speisen",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Caesar's Salad",
+          "beschreibung": "Romanasalat in Parmesandressing mit Kirschtomaten und Croûtons",
+          "preise": [
+            {
+              "label": "",
+              "preis": "13,50"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "A,C,D,G,J",
+          "verfuegbar": true,
+          "auszug": "Salads"
+        },
+        {
+          "name": "… mit gebratener Hähnchenbrust",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "16,50"
+            }
+          ],
+          "zusatzstoffe": "2,6",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "… mit Tiger Prawns vom Grill",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "2,7",
+          "allergene": "A,B,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Salad Bowl „New Orleans“",
+          "beschreibung": "Mit gebratener Hähnchenbrust, gerösteten Sonnenblumenkernen und Paprika",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "6",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Chef Salad",
+          "beschreibung": "Mit Karottenraspeln, Tomaten, Gurken, Schinkenstreifen, Emmentaler und Ei",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "2,3,4",
+          "allergene": "A,C,L",
+          "verfuegbar": true,
+          "auszug": "Salads"
+        },
+        {
+          "name": "Cobb Salad",
+          "beschreibung": "Mit Schinken, Hähnchen, Käse, Pilzen, Ei und Tomate, Speck und Croûtons",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "2,3,6",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true,
+          "auszug": "Salads"
+        },
+        {
+          "name": "Jamaica Salad",
+          "beschreibung": "Saisonsalate mit Hähnchenbrust, Shrimps in Mango-Chutney & frischem Obst",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "2,3,4",
+          "allergene": "A,C,G,H,L,J,E",
+          "verfuegbar": true
+        },
+        {
+          "name": "Feta & Grilled Veggies",
+          "beschreibung": "Gebackener Feta auf Rucolasalat mit Grillgemüse und Weißbrot",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "A,C,G",
+          "verfuegbar": true,
+          "auszug": "Salads"
+        },
+        {
+          "name": "Feldsalat",
+          "beschreibung": "Knackiger Feldsalat mit Rinderfiletstreifen, hausgemachtem Balsamico-Dressing und frischem Baguette",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "2,3,6",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Garden Salad",
+          "beschreibung": "Gemischter Rohkostsalat in Hausdressing",
+          "preise": [
+            {
+              "label": "",
+              "preis": "12,50"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "A,C,L",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "baked-potatoes",
+      "name": "Baked Potatoes",
+      "bereich": "speisen",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Baked Potato",
+          "beschreibung": "Gebackene Kartoffel mit Sour Cream und kleinem Salat",
+          "preise": [
+            {
+              "label": "",
+              "preis": "14,50"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "C,G,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "… mit gebratenen Hähnchenbruststreifen",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "2,6",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "… mit geräuchertem Lachs",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "C,G,J,D",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "steaks",
+      "name": "Steaks",
+      "bereich": "speisen",
+      "hinweis": "Zu jedem Steak servieren wir hausgemachte Kräuterbutter und eine Beilage Ihrer Wahl: Ofenkartoffel mit Sour Cream (Zusatzstoffe 2 / Allergene C,G,J), Western Potatoes mit Dip (1,2,6,7 / A,C,G,J), gemischter Salat in Hausdressing (A,C,J) oder Gemüseauswahl vom Grill. Jede extra Beilage 6,50 €. Extra Dip (Mayo, BBQ, Avocado oder Sweet Chili) 1,00 €, extra Baguette 1,20 €, extra Knoblauchbaguette 2,50 €.",
+      "gerichte": [
+        {
+          "name": "Filet Mignon",
+          "beschreibung": "Superzartes südamerikanisches Rinderfilet",
+          "preise": [
+            {
+              "label": "250 g",
+              "preis": "38,90"
+            },
+            {
+              "label": "180 g",
+              "preis": "32,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "auszug": "Steaks & Burger"
+        },
+        {
+          "name": "Rib Eye Steak",
+          "beschreibung": "Schön marmoriertes Steak vom südamerikanischen Rind",
+          "preise": [
+            {
+              "label": "300 g",
+              "preis": "32,90"
+            },
+            {
+              "label": "230 g",
+              "preis": "28,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "auszug": "Steaks & Burger"
+        }
+      ]
+    },
+    {
+      "id": "hamburgers",
+      "name": "Hamburgers",
+      "bereich": "speisen",
+      "hinweis": "Unsere Burger sind 180 g pures Beef im Sesambun und werden mit Salat, Tomate, Gurke und Mayonnaise zubereitet. Dazu gibt's Western Potatoes, unsere Barbecuesauce und auf Wunsch ein Spiegelei (+1,50 €).",
+      "gerichte": [
+        {
+          "name": "Classic Hamburger",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "16,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,K,J",
+          "verfuegbar": true,
+          "auszug": "Steaks & Burger"
+        },
+        {
+          "name": "Cheeseburger",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,K,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bacon & Cheeseburger",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,K,J,L",
+          "verfuegbar": true
+        },
+        {
+          "name": "Chickenburger",
+          "beschreibung": "Hähnchenbrust mit Käse & Rahmpilzen",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,90"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,C,F,G,H,I,J,K",
+          "verfuegbar": true
+        },
+        {
+          "name": "Crispy Chickenburger",
+          "beschreibung": "Knusprige Hähnchenbrust",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,C,F,G,H,I,J,K",
+          "verfuegbar": true
+        },
+        {
+          "name": "Chili Burger",
+          "beschreibung": "Scharfer Cheeseburger mit Bacon & Sweet Chili",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,90"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,K,I,J,L",
+          "verfuegbar": true
+        },
+        {
+          "name": "Country Burger",
+          "beschreibung": "Röstzwiebeln, Mais & Paprika",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,90"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,K,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Italian Burger",
+          "beschreibung": "Rucola & Grana Padano Käse",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,C,F,G,K,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "XL Double Beef Burger",
+          "beschreibung": "360 g Rindfleisch, Käse & Bacon",
+          "preise": [
+            {
+              "label": "",
+              "preis": "23,90"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,J,K,L",
+          "verfuegbar": true,
+          "auszug": "Steaks & Burger"
+        },
+        {
+          "name": "Veggie Burger",
+          "beschreibung": "Aubergine, Zucchini und Avocado",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,J,K",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "specials",
+      "name": "Specials",
+      "bereich": "speisen",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Wokgemüse",
+          "beschreibung": "Mit Sweet Chili, Sojasauce und Duftreis",
+          "preise": [
+            {
+              "label": "ohne Fleisch",
+              "preis": "16,50"
+            },
+            {
+              "label": "mit Hähnchenbrust",
+              "preis": "18,50"
+            },
+            {
+              "label": "mit Rinderfiletstreifen",
+              "preis": "24,50"
+            }
+          ],
+          "zusatzstoffe": "2,6,7",
+          "allergene": "A,B,C,D,F,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tiger Prawns",
+          "beschreibung": "Auf pikantem Wokgemüse, serviert mit Duftreis",
+          "preise": [
+            {
+              "label": "",
+              "preis": "24,50"
+            }
+          ],
+          "zusatzstoffe": "2,6,7",
+          "allergene": "A,B,C,D,F,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Thai Chicken Pasta",
+          "beschreibung": "Penne mit Hähnchenbrust und Pilzen in Currysauce",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Spare Ribs American Style",
+          "beschreibung": "Mit Western Potatoes und BBQ Dip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "20,50"
+            }
+          ],
+          "zusatzstoffe": "1,2,3,6,7",
+          "allergene": "A,C,G,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Mexican Burrito",
+          "beschreibung": "Mit Rindfleisch, Mais, Paprika und Cheddarkäse überbacken, dazu Guacamole und Salatgarnitur",
+          "preise": [
+            {
+              "label": "",
+              "preis": "20,50"
+            }
+          ],
+          "zusatzstoffe": "1,3,6,7",
+          "allergene": "A,F,G,K,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Quesada de Pollo",
+          "beschreibung": "Gefüllte Tortilla mit Hähnchen, Paprika & Pilzen, dazu Reis, Cheddarkäse überbacken und Salsa Picante",
+          "preise": [
+            {
+              "label": "",
+              "preis": "20,50"
+            }
+          ],
+          "zusatzstoffe": "1,2,3,6,7",
+          "allergene": "A,C,G,H,I,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Chili Marinated Beef",
+          "beschreibung": "Rinderfiletstreifen in Chili-Soja Marinade mit Erdnussbutter und Duftreis",
+          "preise": [
+            {
+              "label": "",
+              "preis": "27,90"
+            }
+          ],
+          "zusatzstoffe": "1,2,4,6",
+          "allergene": "E,F,G",
+          "verfuegbar": true
+        },
+        {
+          "name": "Quesadilla",
+          "beschreibung": "Mit Tomaten, Avocado, Paprika, Cheddarkäse, dazu Tomatensalsa und Sourcream",
+          "preise": [
+            {
+              "label": "",
+              "preis": "18,50"
+            }
+          ],
+          "zusatzstoffe": "2,6,7",
+          "allergene": "A,C,G,L",
+          "verfuegbar": true
+        },
+        {
+          "name": "Santa Fe Wrap",
+          "beschreibung": "Mit panierter Hähnchenbrust, Eisbergsalat, Paprikastreifen, Cheddarkäse und Mayonnaise, dazu Western Potatoes und Avocadodip",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "1,2,6,7",
+          "allergene": "A,C,G,J",
+          "verfuegbar": true
+        },
+        {
+          "name": "Texas Ranch Wrap",
+          "beschreibung": "Mit saftigem Schweinefleisch, Speck, Zwiebeln und Champignons, Tomate, Salat und Cheddarkäse, dazu Western Potatoes und BBQ",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "1,2,6,7",
+          "allergene": "A,C,G,J,L",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tuna Wrap",
+          "beschreibung": "Mit Thunfisch, Salat, gekochtem Ei, Tomate, Zwiebeln und Käse, dazu Western Potatoes und Mayonnaise",
+          "preise": [
+            {
+              "label": "",
+              "preis": "17,50"
+            }
+          ],
+          "zusatzstoffe": "1,2,6,7",
+          "allergene": "A,C,G,J",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "sweets",
+      "name": "Sweets",
+      "bereich": "speisen",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Affogato",
+          "beschreibung": "Espresso mit einer Kugel Vanilleis",
+          "preise": [
+            {
+              "label": "",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "A,G",
+          "verfuegbar": true
+        },
+        {
+          "name": "Death by Chocolate",
+          "beschreibung": "3 × Schokolade: Eis, Mousse & ein Brownie",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "A,C,G,E,H,F",
+          "verfuegbar": true
+        },
+        {
+          "name": "Apfelstrudel",
+          "beschreibung": "Mit Vanilleis & Schlagsahne",
+          "preise": [
+            {
+              "label": "",
+              "preis": "6,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "A,G",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "kaffee-und-espresso",
+      "name": "Kaffee & Espresso",
+      "bereich": "getraenke",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Espresso",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Espresso doppelt",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "4,40"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Espresso macchiato",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Cappuccino",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tasse Kaffee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "3,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Latte Macchiato",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Flavoured Macchiato",
+          "beschreibung": "Karamell, Mandel, Kokosnuss",
+          "preise": [
+            {
+              "label": "",
+              "preis": "4,70"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Heiße Schokolade",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bailey's Shot",
+          "beschreibung": "Heißgetränk mit 2 cl Bailey's",
+          "preise": [
+            {
+              "label": "",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "tee",
+      "name": "Tee",
+      "bereich": "getraenke",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Schwarzer Tee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Grüner Tee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Pfefferminztee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Kamillentee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Hagebuttentee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Früchtetee",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "2,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Schwarzer Tee mit Rum (2 cl)",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "5,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "erfrischungen",
+      "name": "Erfrischungen",
+      "bereich": "getraenke",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Tafelwasser",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "3,20"
+            },
+            {
+              "label": "1,0 l",
+              "preis": "6,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Mineralwasser medium",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,25 l",
+              "preis": "3,30"
+            },
+            {
+              "label": "0,5 l",
+              "preis": "4,80"
+            },
+            {
+              "label": "0,75 l",
+              "preis": "6,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Naturell (still)",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,25 l",
+              "preis": "3,30"
+            },
+            {
+              "label": "0,5 l",
+              "preis": "4,80"
+            },
+            {
+              "label": "0,75 l",
+              "preis": "6,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Coca Cola",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "1,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Coca Cola light / zero",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,33 l",
+              "preis": "4,50"
+            }
+          ],
+          "zusatzstoffe": "1,8,6",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Fanta, Sprite, Spezi",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "1,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Orangina",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,25 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Orangina rouge",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,25 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "1,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bionade",
+          "beschreibung": "Holunder, Orange-Ingwer, Litschi, Kräuter",
+          "preise": [
+            {
+              "label": "0,33 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Schweppes Tonic Water",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "9",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Schweppes Ginger Ale",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Schweppes Bitter Lemon",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "9",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Red Bull",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,25 l",
+              "preis": "4,50"
+            }
+          ],
+          "zusatzstoffe": "1,8,10",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Ice Tea Zitrone / Pfirsich",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "3,80"
+            }
+          ],
+          "zusatzstoffe": "1,6",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "saefte",
+      "name": "Säfte",
+      "bereich": "getraenke",
+      "hinweis": "Streker Natursäfte",
+      "gerichte": [
+        {
+          "name": "Apfelsaft",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Orangensaft",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Ananassaft",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Maracujanektar",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bananennektar",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Kirschnektar",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Roter Traubensaft",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Johannisbeernektar",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tomatensaft",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "KiBa & Saftkombination",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "3,50"
+            },
+            {
+              "label": "0,4 l",
+              "preis": "5,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Saftschorle",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "bier",
+      "name": "Bier",
+      "bereich": "getraenke",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Löwenbräu München",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Vom Fass (Franziskaner)"
+        },
+        {
+          "name": "Radler",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "4,20"
+            },
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Vom Fass (Franziskaner)"
+        },
+        {
+          "name": "Radler alkoholfrei",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Vom Fass (Franziskaner)"
+        },
+        {
+          "name": "Hefeweizen",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,3 l",
+              "preis": "4,20"
+            },
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Vom Fass (Franziskaner)"
+        },
+        {
+          "name": "Hefe-Mix",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Vom Fass (Franziskaner)"
+        },
+        {
+          "name": "Beck's Classic / Gold / Lemon",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,33 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Dunkles Hefeweizen",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Kristallweizen",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Alkoholfrei Beck's",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,33 l",
+              "preis": "4,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Alkoholfreies Hefeweizen",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Augustiner Hell",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "4,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Desperados",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,33 l",
+              "preis": "5,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Spaten",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,5 l",
+              "preis": "4,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        },
+        {
+          "name": "Köstritzer dunkles Bier",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,33 l",
+              "preis": "4,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Flaschenbiere"
+        }
+      ]
+    },
+    {
+      "id": "prosecco-und-sekt",
+      "name": "Prosecco & Sekt",
+      "bereich": "getraenke",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Prosecco Frizzante",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,1 l",
+              "preis": "4,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Flasche Prosecco",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,75 l",
+              "preis": "23,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Geldermann Sekt",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,75 l",
+              "preis": "26,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Flasche Piccolo",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "9,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Geldermann Rosé",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "0,75 l",
+              "preis": "29,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "weine",
+      "name": "Weine",
+      "bereich": "getraenke",
+      "hinweis": "Alle Weine enthalten Sulfite.",
+      "gerichte": [
+        {
+          "name": "Chardonnay",
+          "beschreibung": "Kalifornien, trocken, Äpfel und helles Steinobst, harmonische Säure",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Weißweine"
+        },
+        {
+          "name": "Pinot Grigio",
+          "beschreibung": "Italien, trocken, frisch und ausdrucksvoll, Duft nach Steinobst",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Weißweine"
+        },
+        {
+          "name": "Lugana",
+          "beschreibung": "Italien, trocken, blumiger Duft",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Weißweine"
+        },
+        {
+          "name": "Suade Sauvignon Blanc",
+          "beschreibung": "Italien, trocken, Aromen von tropischen Früchten",
+          "preise": [
+            {
+              "label": "0,7 l",
+              "preis": "23,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Weißweine"
+        },
+        {
+          "name": "Carbernet Sauvignon",
+          "beschreibung": "Kalifornien, trocken, konzentriert am Gaumen, unser Steakwein",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rotweine"
+        },
+        {
+          "name": "Zinfandel",
+          "beschreibung": "Kalifornien, trocken, rund und weich, pfefferig, erinnert an Brombeeren",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rotweine"
+        },
+        {
+          "name": "Merlot",
+          "beschreibung": "Chile, trocken, dunkle Beeren, feine Säure",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rotweine"
+        },
+        {
+          "name": "Shiraz",
+          "beschreibung": "Australien, trocken, tiefrot und kräftig, Lakritz und Brombeeren",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rotweine"
+        },
+        {
+          "name": "Primitivo",
+          "beschreibung": "Italien, trocken, würzig, pfefferig, erinnert an Waldfrüchte",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rotweine"
+        },
+        {
+          "name": "El Ruden Astoria",
+          "beschreibung": "Italien, trocken, Barrique, Aroma von dunklen Beeren",
+          "preise": [
+            {
+              "label": "0,7 l",
+              "preis": "27,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rotweine"
+        },
+        {
+          "name": "Rosé Bardolino",
+          "beschreibung": "Italien, trocken, leicht, fruchtiges Bouquet mit Rosenanklängen",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Roséweine"
+        },
+        {
+          "name": "Zinfandel Rosé",
+          "beschreibung": "Kalifornien, halbtrocken, erinnert an Erdbeeren und helle Kirschen",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "6,60"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Roséweine"
+        },
+        {
+          "name": "Weinschorle",
+          "beschreibung": "Rot, weiß, rosé, süß oder sauer",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "4,80"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Roséweine"
+        }
+      ]
+    },
+    {
+      "id": "aperitifs",
+      "name": "Apéritifs",
+      "bereich": "getraenke",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Martini",
+          "beschreibung": "Bianco, Rosso",
+          "preise": [
+            {
+              "label": "",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sandeman Sherry dry",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sandeman Portwein",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Pernod mit Eiswasser",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "5,50"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Aperol oder Campari",
+          "beschreibung": "Auf Eis mit Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,50"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Aperol oder Campari",
+          "beschreibung": "Auf Eis mit Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sanbittèr alkoholfrei",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "3,80"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sanbittèr mit Orangensaft",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "",
+              "preis": "6,50"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "cocktails-before-dinner",
+      "name": "Cocktails before dinner",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Martini-Cocktail",
+          "beschreibung": "Gin, Wodka, Martini, Olive",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Manhattan",
+          "beschreibung": "Jim Beam, Vermuth rot, Angostura",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Gimlet",
+          "beschreibung": "Gin o. Wodka, Rose's Lime, Limette",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Americano",
+          "beschreibung": "Campari, Vermuth rot, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Margarita",
+          "beschreibung": "Tequila, Triple Sec, Limettensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Daiquiri",
+          "beschreibung": "Rum weiß, Zitronensaft, Zucker",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bloody Mary",
+          "beschreibung": "Wodka, Zitronensaft, Tomatensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "White Lady",
+          "beschreibung": "Gin, Triple Sec, Zitronensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Cosmopolitan",
+          "beschreibung": "Wodka, Cranberrysirup, Triple Sec, Limettensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Lillet",
+          "beschreibung": "Lillet-Wild Berry",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Hugo",
+          "beschreibung": "Prosecco, Minze, Limette, Holunderblütensirup, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Aperol Spritz",
+          "beschreibung": "Aperol, Prosecco, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Martini Royal",
+          "beschreibung": "Martini, Sekt, Limette",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sarti Spritz",
+          "beschreibung": "Sarti, Prosecco, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Limoncello Spritz",
+          "beschreibung": "Limoncello, Prosecco, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Déjà-Vu",
+          "beschreibung": "Déjà-Vu, Tonic Water",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Martini Tonic",
+          "beschreibung": "Martini weiß, Tonic Water",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "coladas",
+      "name": "Coladas",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Piña Colada",
+          "beschreibung": "Rum weiß, Kokossirup, Sahne, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "auszug": "Cocktails"
+        },
+        {
+          "name": "Erdbeercolada",
+          "beschreibung": "Rum weiß, Kokossirup, Sahne, Erdbeerpüree & -sirup, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Golden Colada",
+          "beschreibung": "Rum braun, Galliano, Sahne, Kokossirup, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Finlandia",
+          "beschreibung": "Wodka, Galliano, Sahne, Kokossirup, Orangensaft, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Prince",
+          "beschreibung": "Tequila weiß, Licor 43, Sahne, Kokossirup, Maracujanektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Flying Cangaroo",
+          "beschreibung": "Rum weiß, Wodka, Galliano, Sahne, Kokossirup, Ananas- & Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Swimmingpool",
+          "beschreibung": "Wodka, Rum weiß, Kokossirup, Sahne, Ananassaft, Blue Curaçao",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "strong-classics",
+      "name": "Strong Classics",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Long Island Iced Tea",
+          "beschreibung": "Tequila & Rum weiß, Wodka, Dry Gin, Triple Sec, Rose's Lime, Rose's Lemon Squash, Cola",
+          "preise": [
+            {
+              "label": "",
+              "preis": "10,90"
+            }
+          ],
+          "zusatzstoffe": "1,2,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Mai Tai",
+          "beschreibung": "Premium Rum braun & weiß, Triple Sec, Mandelsirup, Zitronensaft, Rose's Lemon, Myers's Rum",
+          "preise": [
+            {
+              "label": "",
+              "preis": "10,90"
+            }
+          ],
+          "zusatzstoffe": "2,7",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Mai Tai Salza",
+          "beschreibung": "Tequila braun & weiß, Triple Sec, Mandelsirup, Zitronensaft, Rose's Lemon",
+          "preise": [
+            {
+              "label": "",
+              "preis": "10,90"
+            }
+          ],
+          "zusatzstoffe": "2,7",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Zombie",
+          "beschreibung": "5 × Rum braun, Apricot Brandy, Grenadine, Zitronen-, Maracuja-, Ananas-, Orangensaft, Myers's Rum",
+          "preise": [
+            {
+              "label": "",
+              "preis": "11,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "after-dinner",
+      "name": "After Dinner",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Brandy Alexander",
+          "beschreibung": "Brandy, Sahne, Crème de Cacao braun",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Black Russian",
+          "beschreibung": "Wodka, Kahlùa",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "1,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Espresso Martini",
+          "beschreibung": "Wodka, Espresso, Kahlùa",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "1,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Orgasmus",
+          "beschreibung": "Wodka, Triple Sec, Amaretto, Crème de Cacao weiß, Sahne",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Cartagena",
+          "beschreibung": "Weißer Rum, Licor 43, Sahne",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Golden Cadillac",
+          "beschreibung": "Galliano, Sahne, Crème de Cacao weiß",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Snoopy",
+          "beschreibung": "Wodka, Grenadine, Amaretto, Bananenlikör",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,20"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "sours",
+      "name": "Sours",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Aperol Sour",
+          "beschreibung": "Aperol, Zitronensaft, Orangensaft, Zuckersirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Vodka Sour",
+          "beschreibung": "Wodka, Zitronensaft, Zuckersirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bourbon Sour",
+          "beschreibung": "Bourbon, Zitronensaft, Zuckersirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Southern Sour",
+          "beschreibung": "Southern Comfort, Zitronensaft, Zuckersirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Amaretto Sour",
+          "beschreibung": "Amaretto, Zitronensaft, Zuckersirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "fizzes",
+      "name": "Fizzes",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Gin Fizz",
+          "beschreibung": "Dry Gin, Zitronensaft, Zuckersirup, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Martini Jigger",
+          "beschreibung": "Martini Bianco, Zitronensaft, Zuckersirup, Bitter Lemon",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "9",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Singapore Sling",
+          "beschreibung": "Dry Gin, Cherry, Soda, Zitronensaft, Zuckersirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tom Collins",
+          "beschreibung": "Gerührter Gin Fizz",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Colonel Collins",
+          "beschreibung": "Jim Beam, Zitronensaft, Zuckersirup, Soda",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "caipis-und-co",
+      "name": "Caipis & Co",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Caipirinha",
+          "beschreibung": "Limettenstücke, brauner Zucker, Rose's Lime, Cachaça, Crushed Ice",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Caipirówka",
+          "beschreibung": "Limettenstücke, brauner Zucker, Rose's Lime, Wodka, Crushed Ice",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Ananas Caipi",
+          "beschreibung": "Frische Ananas, brauner Zucker, Cachaça, Ananassaft, Crushed Ice",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Mojito",
+          "beschreibung": "Limettenstücke, Minze, brauner Zucker, brauner Rum, Limonade",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true,
+          "auszug": "Cocktails"
+        },
+        {
+          "name": "Raspberry Mojito",
+          "beschreibung": "Limettenstücke, Minze, brauner Zucker, brauner Rum, Himbeerpüree, Himbeersirup, Limonade",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Strawberry Cai'perol",
+          "beschreibung": "Limettenstücke, brauner Zucker, Rose's Lime, Aperol, Erdbeerpüree, Crushed Ice",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1,2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Cuba Libre",
+          "beschreibung": "Brauner Rum, Limette, Coke",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1,8",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Harvey Wallbanger",
+          "beschreibung": "Wodka, Galliano, Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tequila Sunrise",
+          "beschreibung": "Tequila, Grenadine, Zitronen- und Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true,
+          "auszug": "Cocktails"
+        }
+      ]
+    },
+    {
+      "id": "frozen-cocktails",
+      "name": "Frozen Cocktails",
+      "bereich": "cocktails",
+      "hinweis": "Alle Frozen Margaritas auch als Daiquiris – mit Rum statt Tequila und ohne Triple Sec.",
+      "gerichte": [
+        {
+          "name": "Strawberry Margarita",
+          "beschreibung": "Tequila, Zitronensaft, Triple Sec, Erdbeerpüree & -sirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Banana Margarita",
+          "beschreibung": "Tequila, Banane, Zitronensaft, Triple Sec, Bananennektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Schatzi's Best Margarita",
+          "beschreibung": "Tequila, Zitronensaft, Triple Sec, Mangosirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true,
+          "auszug": "Cocktails"
+        }
+      ]
+    },
+    {
+      "id": "fancy-drinks",
+      "name": "Fancy Drinks",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Red Love",
+          "beschreibung": "Malibu, Erdbeerpüree & -sirup, Zitronensaft, Orangensaft, Maracujasaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1,2,6",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Touch Down",
+          "beschreibung": "Wodka, Apricot Brandy, Grenadine, Maracujanektar, Zitrone, Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Papa Hemingway",
+          "beschreibung": "Myer's Rum, Triple Sec, Angostura, Zuckersirup, Schweppes Ginger Ale",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Planter's Punch",
+          "beschreibung": "Myer's Rum, Grenadine, Angostura, Zitronensaft, Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Blue Shark",
+          "beschreibung": "Havana Club 3 Años, Blue Curaçao, Rose's Lemon Squash, Tonic Water",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1,9",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Coco Queen",
+          "beschreibung": "Malibu, Grenadine, Zitronensaft, Ananassaft, Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Red Ice",
+          "beschreibung": "Weißer Rum, Kirschnektar, Limettensaft, Mangosirup, Red Bull",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1,8,10",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Coco Loco",
+          "beschreibung": "Weißer Rum & Tequila, Dry Gin, Zitronensaft, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Batida de Maracuja",
+          "beschreibung": "Cachaça, Rose's Lime, Maracujanektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Brazil",
+          "beschreibung": "Rum braun, Grenadine, Apricot Brandy, Zitronensaft, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Latin Lover",
+          "beschreibung": "Cachaça, Tequila weiß, Rose's Lime, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Jungle Juice",
+          "beschreibung": "Bananenlikör, Apricot Brandy, Dry Gin, Zitronensaft, Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sweet Heaven",
+          "beschreibung": "Cachaça, Batida de Coco, Blue Curaçao, Ananassaft, Bananennektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Scarlett",
+          "beschreibung": "Southern Comfort, Maracujasaft, Rose's Lime & Lemon, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sex on the Beach",
+          "beschreibung": "Wodka, Pfirsichlikör, Grenadine, Cranberrysirup, Zitronensaft, Orangensaft, Ananassaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Tonga Punch",
+          "beschreibung": "Rum braun, Batida de Coco, Bols Maracuja, Lemon Squash, Maracujanektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "9,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "alkoholfreie-cocktails",
+      "name": "Alkoholfreie Cocktails",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Virgin Colada",
+          "beschreibung": "Ananassaft, Kokossirup, Sahne",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Bali Boo",
+          "beschreibung": "Ananas-, Orangen- & Zitronensaft, Maracujanektar, Rose's Lemon, Bols Blue AFG, Bitter Lemon",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1,9",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Schatzi's Star",
+          "beschreibung": "Orangensaft, Ananassaft, Kokosnusssirup, Sahne",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Spitfire",
+          "beschreibung": "Ananassaft, Orangensaft, Rose's Lime, Zitronensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Deep Sea",
+          "beschreibung": "Ananas- & Zitronensaft, Maracujanektar, Grenadine, Bols Blue AFG",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Fresh'Up",
+          "beschreibung": "Limette, brauner Zucker, Rose's Lime, Sprite",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Regeneration",
+          "beschreibung": "Frisches Obst, Fruchtsirups, Zitronensaft, Orangensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sweet Kiss",
+          "beschreibung": "Orangensaft, Maracujanektar, Sahne, Himbeerpüree & -sirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Coconut Kiss",
+          "beschreibung": "Orangensaft, Erdbeerpüree, Sahne, Kokossirup",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Fruit 66",
+          "beschreibung": "Kiwisirup, Zitronen-, Orangen-, Ananas-, Maracuja-, Bananen-, Kirschsaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Banango",
+          "beschreibung": "Bananen- und Maracujanektar, Mangosirup, Himbeerpüree, Zitronensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Sportsman",
+          "beschreibung": "Orangensaft, Ananassaft, Grenadine, Zitronensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "What about Eve?",
+          "beschreibung": "Erdbeersirup, Karamellsirup, Rose's Lime, Zitronensaft, Orangensaft, Maracujanektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1,2",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Wake Up",
+          "beschreibung": "Frische Banane, Zitronensaft, Orangensaft, Maracujanektar",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Red Banana",
+          "beschreibung": "Frische Banane, Sahne, Grenadine, Zuckersirup, kalte Vollmilch",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Banana Joe",
+          "beschreibung": "Frische Banane, Zitronensaft, Sahne, Bananensaft",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Ipanema",
+          "beschreibung": "Limette, brauner Zucker, Maracujanektar, Bitter Lemon",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "9",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Cool Water",
+          "beschreibung": "Rose's Lime & Lemon Squash, Bols Blue AFG, Ananassaft, Bitter Lemon",
+          "preise": [
+            {
+              "label": "",
+              "preis": "7,90"
+            }
+          ],
+          "zusatzstoffe": "1,9",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "longdrinks",
+      "name": "Longdrinks",
+      "bereich": "cocktails",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Wodka Red Bull",
+          "beschreibung": "& andere Red Bull Longdrinks",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "1,8,10",
+          "allergene": "",
+          "verfuegbar": true
+        },
+        {
+          "name": "Gin, Wodka, Rum, Whiskey, Liköre … (4 cl)",
+          "beschreibung": "Mit Softdrink nach Wahl",
+          "preise": [
+            {
+              "label": "0,2 l",
+              "preis": "8,90"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true
+        }
+      ]
+    },
+    {
+      "id": "whiskey",
+      "name": "Whiskey",
+      "bereich": "spirituosen",
+      "hinweis": "Zu allen Whisk(e)ys servieren wir ein Glas Eiswasser extra.",
+      "gerichte": [
+        {
+          "name": "John Haig",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Scotch Whisky"
+        },
+        {
+          "name": "Teacher's Highland",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Scotch Whisky"
+        },
+        {
+          "name": "Ballantine's",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "7,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Scotch Whisky"
+        },
+        {
+          "name": "Chivas Regal",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "8,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Scotch Whisky"
+        },
+        {
+          "name": "Johnnie Walker Red Label",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Scotch Whisky"
+        },
+        {
+          "name": "Johnnie Walker Black Label",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "8,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Scotch Whisky"
+        },
+        {
+          "name": "Canadian Club",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "5,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Canadian Whiskey"
+        },
+        {
+          "name": "Black Velvet",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Canadian Whiskey"
+        },
+        {
+          "name": "Jack Daniel's Old No. 7",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bourbon Whiskey"
+        },
+        {
+          "name": "Gentleman Jack",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bourbon Whiskey"
+        },
+        {
+          "name": "Jack Daniel's Single Barrel",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "7,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bourbon Whiskey"
+        },
+        {
+          "name": "Jim Beam",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "6,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bourbon Whiskey"
+        },
+        {
+          "name": "Jim Beam Black Label",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "7,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bourbon Whiskey"
+        },
+        {
+          "name": "Tullamore Dew 8 Years",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "7,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Irish Whisky"
+        },
+        {
+          "name": "Jameson",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "7,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Irish Whisky"
+        },
+        {
+          "name": "Bowmore Islay Single 12 Y.",
+          "beschreibung": "Leicht rauchig, Schokolade, Birne, Zitrone",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "5,50"
+            },
+            {
+              "label": "4 cl",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Single Malt"
+        },
+        {
+          "name": "Highland Park",
+          "beschreibung": "Leichte Rauchnote, ganz leicht ölig",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "6,50"
+            },
+            {
+              "label": "4 cl",
+              "preis": "11,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Single Malt"
+        },
+        {
+          "name": "Glenmorangie Highland",
+          "beschreibung": "Mittlerer Körper, ein Hauch Lakritz",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "8,00"
+            },
+            {
+              "label": "4 cl",
+              "preis": "14,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Single Malt"
+        },
+        {
+          "name": "Bushmills Irish Single Malt",
+          "beschreibung": "Starker grüner Tee, weiße Schokolade",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "5,50"
+            },
+            {
+              "label": "4 cl",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Single Malt"
+        },
+        {
+          "name": "The Glenlivet 12 Jahre",
+          "beschreibung": "Reife Birne & Aprikose, Mandelplätzchen & frisch geriebener Ingwer im Abgang",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "5,50"
+            },
+            {
+              "label": "4 cl",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Single Malt"
+        }
+      ]
+    },
+    {
+      "id": "spirituosen",
+      "name": "Spirituosen",
+      "bereich": "spirituosen",
+      "hinweis": "",
+      "gerichte": [
+        {
+          "name": "Grappa Bianca",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Grappa"
+        },
+        {
+          "name": "Grappa di Barolo",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "5,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Grappa"
+        },
+        {
+          "name": "Fernet Branca",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bitter"
+        },
+        {
+          "name": "Averna",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bitter"
+        },
+        {
+          "name": "Ramazotti",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bitter"
+        },
+        {
+          "name": "Cynar",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bitter"
+        },
+        {
+          "name": "Jägermeister",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Bitter"
+        },
+        {
+          "name": "Linie Akvavit",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Korn & Brand"
+        },
+        {
+          "name": "Edelbrand Williamsbirne",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Korn & Brand"
+        },
+        {
+          "name": "Ouzo",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Korn & Brand"
+        },
+        {
+          "name": "Sambucca Molinari",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Korn & Brand"
+        },
+        {
+          "name": "Absolut Wodka",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Wodka"
+        },
+        {
+          "name": "Three Sixty",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Wodka"
+        },
+        {
+          "name": "Smirnoff Wodka",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Wodka"
+        },
+        {
+          "name": "Moskovskaya",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Wodka"
+        },
+        {
+          "name": "Grasovka",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Wodka"
+        },
+        {
+          "name": "Sauza Silver",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Tequila"
+        },
+        {
+          "name": "Sauza Gold",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Tequila"
+        },
+        {
+          "name": "Gordon's",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Gin"
+        },
+        {
+          "name": "Tanqueray",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Gin"
+        },
+        {
+          "name": "Bombay Saphire",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Gin"
+        },
+        {
+          "name": "Hendrick's",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Gin"
+        },
+        {
+          "name": "Vecchia Romagna",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Brandy"
+        },
+        {
+          "name": "Metaxa 7 Sterne",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Brandy"
+        },
+        {
+          "name": "Remy Martin",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "5,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Cognac"
+        },
+        {
+          "name": "Delamain Vesper",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "9,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Cognac"
+        },
+        {
+          "name": "Hine Antique",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "4 cl",
+              "preis": "13,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Cognac"
+        },
+        {
+          "name": "Havana Club 3 Years",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rum"
+        },
+        {
+          "name": "Havana Club 7 Years",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "4,00"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rum"
+        },
+        {
+          "name": "Bacardi Light & Dry",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rum"
+        },
+        {
+          "name": "Bacardi 8 Años",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Rum"
+        },
+        {
+          "name": "Malibu",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Liköre"
+        },
+        {
+          "name": "Batida de Coco",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Liköre"
+        },
+        {
+          "name": "Licor 43",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Liköre"
+        },
+        {
+          "name": "Bailey's Irish Cream",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Liköre"
+        },
+        {
+          "name": "Southern Comfort",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Liköre"
+        },
+        {
+          "name": "Di Saronno Amaretto",
+          "beschreibung": "",
+          "preise": [
+            {
+              "label": "2 cl",
+              "preis": "3,50"
+            }
+          ],
+          "zusatzstoffe": "",
+          "allergene": "",
+          "verfuegbar": true,
+          "gruppe": "Liköre"
+        }
+      ]
+    }
+  ],
+  "legende": {
+    "allergene": [
+      {
+        "kuerzel": "A",
+        "text": "Glutenhaltiges Getreide und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "B",
+        "text": "Krebstiere und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "C",
+        "text": "Eier und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "D",
+        "text": "Fische und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "E",
+        "text": "Erdnüsse und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "F",
+        "text": "Soja (Bohnen) und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "G",
+        "text": "Milch und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "H",
+        "text": "Schalenfrüchte"
+      },
+      {
+        "kuerzel": "I",
+        "text": "Sellerie und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "J",
+        "text": "Senf und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "K",
+        "text": "Sesamsamen und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "L",
+        "text": "Schwefeldioxid und Sulphite"
+      },
+      {
+        "kuerzel": "M",
+        "text": "Lupinen und daraus gewonnene Erzeugnisse"
+      },
+      {
+        "kuerzel": "N",
+        "text": "Weichtiere und daraus gewonnene Erzeugnisse"
+      }
+    ],
+    "zusatzstoffe": [
+      {
+        "nummer": "1",
+        "text": "mit Farbstoff"
+      },
+      {
+        "nummer": "2",
+        "text": "konserviert"
+      },
+      {
+        "nummer": "3",
+        "text": "mit Antioxidationsmittel"
+      },
+      {
+        "nummer": "4",
+        "text": "mit Geschmacksverstärker"
+      },
+      {
+        "nummer": "5",
+        "text": "geschwefelt"
+      },
+      {
+        "nummer": "6",
+        "text": "mit Süßungsmittel(n)"
+      },
+      {
+        "nummer": "7",
+        "text": "mit Phosphat"
+      },
+      {
+        "nummer": "8",
+        "text": "coffeinhaltig"
+      },
+      {
+        "nummer": "9",
+        "text": "chininhaltig"
+      },
+      {
+        "nummer": "10",
+        "text": "mit Taurin"
+      }
+    ],
+    "hinweis": "Alle aufgeführten Preise verstehen sich in Euro inklusive der gesetzlichen Mehrwertsteuer und Service. Alle Weine enthalten Sulfite."
+  }
+}

@@ -1,0 +1,3 @@
+/* Schriften lokal gehostet (DSGVO: keine Verbindung zu Google). Inter ist eine variable Schrift, eine Datei deckt 400–800 ab. */
+@font-face{font-family:"Lobster";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/lobster-latin.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 800;font-display:swap;src:url("fonts/inter-latin.woff2") format("woff2")}
