@@ -126,15 +126,15 @@ function karteFullHtml() {
   }).join('\n');
 }
 const bereicheTabs = (karte.bereiche || []).map((b, i) =>
-  '<li><a class="chip" role="tab" href="#bereich-' + esc(b.id) + '" data-tab="bereich-' + esc(b.id) + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + esc(b.name) + '</a></li>').join('');
+  '<a class="chip" role="tab" href="#bereich-' + esc(b.id) + '" data-tab="bereich-' + esc(b.id) + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + esc(b.name) + '</a>').join('');
 
 function auszugHtml() {
   const reiter = start.auszug_reiter || [];
   const all = [];
   kategorien.forEach((c) => (c.gerichte || []).forEach((g) => { if (g.auszug) all.push(g); }));
   const tabs = reiter.filter((r) => all.some((g) => g.auszug === r));
-  const bar = '<ul class="chips" role="tablist" aria-label="Auszug aus der Speisekarte">' + tabs.map((r, i) =>
-    '<li><button type="button" class="chip" role="tab" id="tab-' + i + '" aria-controls="auszug-' + i + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + esc(r) + '</button></li>').join('') + '</ul>';
+  const bar = '<div class="chips" role="tablist" aria-label="Auszug aus der Speisekarte">' + tabs.map((r, i) =>
+    '<button type="button" class="chip" role="tab" id="tab-' + i + '" aria-controls="auszug-' + i + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + esc(r) + '</button>').join('') + '</div>';
   const panels = tabs.map((r, i) =>
     '<div class="panel dishes" role="tabpanel" id="auszug-' + i + '" aria-labelledby="tab-' + i + '">' +
     all.filter((g) => g.auszug === r).map(dishHtml).join('') + '</div>').join('\n');
