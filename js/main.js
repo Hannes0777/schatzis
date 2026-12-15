@@ -35,6 +35,16 @@
   /* Speisekarte: Kategorien-Leiste markiert beim Scrollen die aktuelle Kategorie (Scroll-Spy) */
   var catbar = document.getElementById('catbar');
   if (catbar) {
+    /* Maus: Leiste per Ziehen oder Mausrad seitlich bewegen (wie Wischen am Handy) */
+    (function () {
+      var down = false, sx = 0, sl = 0, moved = false;
+      catbar.style.cursor = 'grab';
+      catbar.addEventListener('mousedown', function (e) { down = true; moved = false; sx = e.pageX; sl = catbar.scrollLeft; catbar.style.scrollSnapType = 'none'; });
+      window.addEventListener('mousemove', function (e) { if (!down) return; var d = e.pageX - sx; if (Math.abs(d) > 4) moved = true; if (moved) { catbar.scrollLeft = sl - d; catbar.style.cursor = 'grabbing'; } });
+      window.addEventListener('mouseup', function () { if (!down) return; down = false; catbar.style.cursor = 'grab'; catbar.style.scrollSnapType = ''; });
+      catbar.addEventListener('click', function (e) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+      catbar.addEventListener('wheel', function (e) { if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && catbar.scrollWidth > catbar.clientWidth) { catbar.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+    })();
     var chips = Array.prototype.slice.call(catbar.querySelectorAll('[data-cat]'));
     var secs = chips.map(function (c) { return document.getElementById(c.getAttribute('data-cat')); });
     var current = null, ticking = false;
