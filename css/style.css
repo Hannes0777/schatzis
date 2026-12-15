@@ -226,6 +226,28 @@ h1,h2,h3{margin:0}
 @media print{.site-header,.bereiche,.call-fab,.checker{display:none}}
 
 /* kleines Foto am Gericht (optional, im CMS pro Gericht) */
-.dish.has-img{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:start}
+.dish.has-img{display:grid;grid-template-columns:minmax(0,1fr) auto 96px;align-items:start}
 .dish-img{width:96px;height:96px;object-fit:cover;border:3px solid var(--ink);border-radius:12px;background:var(--sand)}
-@media (max-width:420px){.dish.has-img{grid-template-columns:72px minmax(0,1fr) auto}.dish-img{width:72px;height:72px}}
+@media (max-width:420px){.dish.has-img{grid-template-columns:minmax(0,1fr) auto 72px}.dish-img{width:72px;height:72px}}
+
+/* Kategorien-Leiste (zum Wischen, wie bei Lieferando) + Bereichs-Bänder */
+:root{--hdr:0px}
+.bereiche{top:0}
+.catbar{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:0;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.catbar::-webkit-scrollbar{display:none}
+.catbar .chip{white-space:nowrap;padding:8px 16px;font-size:15px;scroll-snap-align:start;flex:none}
+.bereich-band{margin-top:40px;background:var(--ink);color:var(--cream);padding:10px 18px;border-radius:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:14px;scroll-margin-top:calc(var(--hdr) + 72px)}
+.bereich-band+.cat{padding-top:20px}
+.cat{scroll-margin-top:calc(var(--hdr) + 72px)}
+.to-top{position:fixed;left:14px;bottom:14px;z-index:30;width:52px;height:52px;border-radius:50%;background:var(--cream);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.to-top[hidden]{display:none}
+.to-top svg{width:26px;height:26px;fill:var(--ink)}
+.to-top:hover{background:#fff}
+@media (min-width:701px){.to-top{left:auto;right:20px;bottom:20px}}
+@media (max-width:1023px){
+  :root{--hdr:72px}
+  .site-header{position:sticky;top:0}
+  .brand{margin-bottom:0;box-shadow:3px 3px 0 var(--ink);padding:3px 10px}
+  .brand img{width:92px}
+  .bereiche{top:var(--hdr)}
+}

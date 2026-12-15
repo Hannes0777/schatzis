@@ -93,41 +93,40 @@ function dishHtml(g) {
   if (g.allergene) tags.push('Allergene ' + esc(g.allergene));
   const off = g.verfuegbar === false;
   const thumb = g.bild ? '<img class="dish-img" src="' + esc(g.bild) + '" alt="' + esc(g.bild_alt || g.name) + '" width="96" height="96" loading="lazy" decoding="async">' : '';
-  return '<div class="dish' + (off ? ' off' : '') + (g.bild ? ' has-img' : '') + '">' + thumb + '<div class="dish-body">' +
+  return '<div class="dish' + (off ? ' off' : '') + (g.bild ? ' has-img' : '') + '">' + '<div class="dish-body">' +
     '<div class="dish-name">' + esc(g.name) + '</div>' +
     (g.beschreibung ? '<div class="dish-desc">' + esc(g.beschreibung) + '</div>' : '') +
     (tags.length ? '<div class="dish-tags">' + tags.join(' · ') + '</div>' : '') +
     (off ? '<span class="off-tag">aktuell nicht verfügbar</span>' : '') +
-    '</div><div class="dish-price">' + priceHtml + '</div></div>';
+    '</div><div class="dish-price">' + priceHtml + '</div>' + thumb + '</div>';
 }
 const slug = (t) => String(t).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/é|è/g, 'e').replace(/&/g, 'und').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const kategorien = (karte.kategorien || []).filter((c) => c.sichtbar !== false).map((c) => Object.assign({}, c, { id: c.id || slug(c.name) }));
 
 function karteFullHtml() {
-  return (karte.bereiche || []).map((b, bi) => {
-    const cats = kategorien.filter((c) => c.bereich === b.id);
-    if (!cats.length) return '';
-    const nav = '<ul class="chips catnav" aria-label="Kategorien in ' + esc(b.name) + '">' +
-      cats.map((c) => '<li><a class="chip" href="#' + esc(c.id) + '">' + esc(c.name) + '</a></li>').join('') + '</ul>';
-    const body = cats.map((c) => {
-      let html = '<section class="cat" id="' + esc(c.id) + '" aria-labelledby="h-' + esc(c.id) + '"><h2 id="h-' + esc(c.id) + '">' + esc(c.name) + '</h2>';
-      if (c.hinweis) html += '<p class="hint">' + esc(c.hinweis) + '</p>';
-      let grp = null, open = false;
-      html += '<div class="dishes">';
-      (c.gerichte || []).forEach((g) => {
-        if ((g.gruppe || '') !== (grp || '')) {
-          grp = g.gruppe || '';
-          html += '</div>' + (grp ? '<h3>' + esc(grp) + '</h3>' : '') + '<div class="dishes">';
-        }
-        html += dishHtml(g);
-      });
-      return html + '</div></section>';
-    }).join('\n').replace(/<div class="dishes"><\/div>/g, '');
-    return '<div class="panel" id="bereich-' + esc(b.id) + '" data-bereich="' + esc(b.id) + '"' + '>' + nav + body + '</div>';
+  let last = '';
+  return kategorien.map((c) => {
+    let html = '';
+    if (c.bereich !== last) {
+      last = c.bereich;
+      const b = (karte.bereiche || []).find((x) => x.id === c.bereich);
+      html += '<div class="bereich-band" id="bereich-' + esc(c.bereich) + '"><span>' + esc(b ? b.name : c.bereich) + '</span></div>';
+    }
+    html += '<section class="cat" id="' + esc(c.id) + '" aria-labelledby="h-' + esc(c.id) + '"><h2 id="h-' + esc(c.id) + '">' + esc(c.name) + '</h2>';
+    if (c.hinweis) html += '<p class="hint">' + esc(c.hinweis) + '</p>';
+    let grp = null;
+    html += '<div class="dishes">';
+    (c.gerichte || []).forEach((g) => {
+      if ((g.gruppe || '') !== (grp || '')) {
+        grp = g.gruppe || '';
+        html += '</div>' + (grp ? '<h3>' + esc(grp) + '</h3>' : '') + '<div class="dishes">';
+      }
+      html += dishHtml(g);
+    });
+    return (html + '</div></section>').replace(/<div class="dishes"><\/div>/g, '');
   }).join('\n');
 }
-const bereicheTabs = (karte.bereiche || []).map((b, i) =>
-  '<a class="chip" role="tab" href="#bereich-' + esc(b.id) + '" data-tab="bereich-' + esc(b.id) + '" aria-selected="' + (i === 0 ? 'true' : 'false') + '">' + esc(b.name) + '</a>').join('');
+const bereicheTabs = kategorien.map((c) => '<a class="chip" href="#' + esc(c.id) + '" data-cat="' + esc(c.id) + '">' + esc(c.name) + '</a>').join('');
 
 function auszugHtml() {
   const reiter = start.auszug_reiter || [];
@@ -221,7 +220,7 @@ function footer() {
     '<a href="https://www.webdesign-ehmann.de" target="_blank" rel="noopener">Erstellt von Webdesign Ehmann</a></div>' +
     '<div class="foot-copy">© 2026 Schatzi\'s Backnang</div></div></footer>\n' +
     '<a class="call-fab" href="tel:{{telHref}}" aria-label="Schatzi\'s anrufen: {{kontakt.telefon}}">' + phoneSvg + 'Anrufen</a>\n' +
-    '<script src="js/main.js" defer></script>';
+    '<button class="to-top" type="button" aria-label="Nach oben" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z"/></svg></button>\n<script src="js/main.js" defer></script>';
 }
 
 function render(tpl) {

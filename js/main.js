@@ -2,6 +2,11 @@
 (function () {
   'use strict';
 
+  /* Höhe des festen Kopfs (Handy) für die Kategorien-Leiste messen */
+  var hdr = document.querySelector('.site-header');
+  var setHdr = function () { document.documentElement.style.setProperty('--hdr', (window.innerWidth < 1024 && hdr ? hdr.offsetHeight : 0) + 'px'); };
+  setHdr(); window.addEventListener('resize', setHdr); window.addEventListener('load', setHdr);
+
   /* Mobile Navigation */
   var burger = document.querySelector('.burger'), nav = document.getElementById('nav');
   if (burger && nav) {
@@ -27,38 +32,40 @@
     if (tabs.length) showAuszug(0);
   }
 
-  /* Tabs: Bereiche auf der Speisekarten-Seite (Links mit Hash, ohne JS stehen alle Bereiche untereinander) */
-  var bereiche = document.getElementById('bereiche');
-  if (bereiche) {
-    var links = bereiche.querySelectorAll('[data-tab]');
-    var panelsB = document.querySelectorAll('.panel[data-bereich]');
-    var showBereich = function (id) {
-      var found = false;
-      panelsB.forEach(function (p) { var on = p.id === id; p.hidden = !on; if (on) found = true; });
-      links.forEach(function (l) { l.setAttribute('aria-selected', l.getAttribute('data-tab') === id ? 'true' : 'false'); });
-      return found;
+  /* Speisekarte: Kategorien-Leiste markiert beim Scrollen die aktuelle Kategorie (Scroll-Spy) */
+  var catbar = document.getElementById('catbar');
+  if (catbar) {
+    var chips = Array.prototype.slice.call(catbar.querySelectorAll('[data-cat]'));
+    var secs = chips.map(function (c) { return document.getElementById(c.getAttribute('data-cat')); });
+    var current = null, ticking = false;
+    var setActive = function (i) {
+      if (i === current) return;
+      current = i;
+      chips.forEach(function (c, k) { c.classList.toggle('on', k === i); if (k === i) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current'); });
+      var c = chips[i];
+      if (c) catbar.scrollTo({ left: c.offsetLeft - (catbar.clientWidth - c.offsetWidth) / 2, behavior: 'smooth' });
     };
-    var fromHash = function () {
-      var h = decodeURIComponent(location.hash.slice(1));
-      if (!h) return showBereich(panelsB[0] && panelsB[0].id);
-      if (showBereich(h)) { window.scrollTo(0, 0); return true; }
-      var cat = document.getElementById(h); // Sprung zu einer Kategorie: richtigen Bereich öffnen
-      var p = cat && cat.closest('.panel[data-bereich]');
-      if (p) { showBereich(p.id); cat.scrollIntoView(); return true; }
-      return showBereich(panelsB[0] && panelsB[0].id);
+    var spy = function () {
+      ticking = false;
+      var bar = catbar.closest('.bereiche'), line = bar.getBoundingClientRect().bottom + 24, idx = 0;
+      secs.forEach(function (s, k) { if (s && s.getBoundingClientRect().top <= line) idx = k; });
+      setActive(idx);
     };
-    links.forEach(function (l) {
-      l.addEventListener('click', function (e) {
-        e.preventDefault();
-        var id = l.getAttribute('data-tab');
-        showBereich(id);
-        history.replaceState(null, '', '#' + id);
-        var top = document.querySelector('.bereiche');
-        if (top) window.scrollTo({ top: Math.max(0, top.offsetTop - 0), behavior: 'auto' });
-      });
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
+    window.addEventListener('resize', spy);
+    spy();
+  }
+
+  /* Pfeil nach oben */
+  var up = document.querySelector('.to-top');
+  if (up) {
+    var upCheck = function () { up.hidden = window.scrollY < 600; };
+    window.addEventListener('scroll', upCheck, { passive: true });
+    upCheck();
+    up.addEventListener('click', function () {
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
     });
-    window.addEventListener('hashchange', fromHash);
-    fromHash();
   }
 
   /* "Jetzt geöffnet": nutzt die Zeiten aus dem CMS (data-hours), rechnet in Berliner Zeit */
