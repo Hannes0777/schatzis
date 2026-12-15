@@ -244,10 +244,17 @@ h1,h2,h3{margin:0}
 .to-top svg{width:26px;height:26px;fill:var(--ink)}
 .to-top:hover{background:#fff}
 @media (min-width:701px){.to-top{left:auto;right:20px;bottom:20px}}
+
+/* Handy: kein Logo, kein roter Balken. Nur der Menü-Knopf, immer oben rechts. */
 @media (max-width:1023px){
-  :root{--hdr:72px}
-  .site-header{position:sticky;top:0}
-  .brand{margin-bottom:0;box-shadow:3px 3px 0 var(--ink);padding:3px 10px}
-  .brand img{width:92px}
-  .bereiche{top:var(--hdr)}
+  :root{--hdr:0px}
+  .site-header{position:fixed;top:0;right:0;left:auto;width:auto;background:transparent;z-index:40}
+  .site-header .wrap{padding:10px;display:block}
+  .brand{display:none}
+  .burger{display:block;background:var(--red);border:2px solid var(--cream);box-shadow:2px 2px 0 var(--ink);width:50px;height:50px;border-radius:12px}
+  .nav{position:fixed;top:68px;left:10px;right:10px;border-radius:16px;border:2px solid var(--ink);background:#8E0C22;padding:6px 18px 10px;box-shadow:4px 4px 0 var(--ink);max-height:calc(100vh - 90px);overflow:auto}
+  .site-header+.checker{display:none}
+  .bereiche .wrap{padding-right:72px}
+  .page-head .wrap{padding-top:64px}
+  .hero{padding-top:72px}
 }

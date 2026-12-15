@@ -4,7 +4,7 @@
 
   /* Höhe des festen Kopfs (Handy) für die Kategorien-Leiste messen */
   var hdr = document.querySelector('.site-header');
-  var setHdr = function () { document.documentElement.style.setProperty('--hdr', (window.innerWidth < 1024 && hdr ? hdr.offsetHeight : 0) + 'px'); };
+  var setHdr = function () { document.documentElement.style.setProperty('--hdr', '0px'); };
   setHdr(); window.addEventListener('resize', setHdr); window.addEventListener('load', setHdr);
 
   /* Mobile Navigation */
