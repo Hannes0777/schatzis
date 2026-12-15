@@ -263,3 +263,8 @@ h1,h2,h3{margin:0}
 .credits-box h3{font-size:1rem;margin:0 0 .4rem}
 .credits{columns:2 320px;padding-left:1.1rem;margin:.6rem 0 0}
 .credits li{margin:0 0 .25rem;break-inside:avoid;overflow-wrap:anywhere}
+
+/* Am PC: alle Kategorien auf einmal sichtbar, mehrzeilig statt seitlich scrollen */
+@media (min-width:1024px){
+  .catbar{flex-wrap:wrap;overflow:visible;cursor:auto!important;gap:8px 8px;padding:6px 0 8px}
+}
