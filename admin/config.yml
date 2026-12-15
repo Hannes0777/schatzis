@@ -69,6 +69,8 @@ collections:
                     fields:
                       - { name: label, label: "Bezeichnung (z. B. 0,3 l, nur bei mehreren Preisen)", widget: string, required: false }
                       - { name: preis, label: "Preis in Euro (z. B. 12,90)", widget: string, pattern: ['^[0-9]+(,[0-9]{1,2})?$', "Bitte nur Zahlen mit Komma, z. B. 12,90"] }
+                  - { name: bild, label: "Kleines Foto (optional)", widget: image, required: false, hint: "Quadratisch oder Querformat, 600 Pixel reichen. Es wird als kleines Bild neben dem Namen gezeigt." }
+                  - { name: bild_alt, label: "Bildbeschreibung (optional, z. B. Burger mit Pommes)", widget: string, required: false }
                   - { name: zusatzstoffe, label: "Zusatzstoffe (Zahlen, z. B. 1,3,7)", widget: string, required: false }
                   - { name: allergene, label: "Allergene (Buchstaben, z. B. A,C,G)", widget: string, required: false }
                   - { name: gruppe, label: "Zwischenüberschrift (optional, z. B. Scotch Whisky)", widget: string, required: false, hint: "Gerichte mit gleicher Zwischenüberschrift müssen direkt untereinander stehen." }

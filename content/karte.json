@@ -658,7 +658,9 @@
           ],
           "zusatzstoffe": "2,6,7",
           "allergene": "A,C,G,L",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/quesadilla-bar.webp",
+          "bild_alt": "Quesadilla mit Salat und Sour Cream"
         },
         {
           "name": "Santa Fe Wrap",

@@ -224,3 +224,8 @@ h1,h2,h3{margin:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.site-header,.bereiche,.call-fab,.checker{display:none}}
+
+/* kleines Foto am Gericht (optional, im CMS pro Gericht) */
+.dish.has-img{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:start}
+.dish-img{width:96px;height:96px;object-fit:cover;border:3px solid var(--ink);border-radius:12px;background:var(--sand)}
+@media (max-width:420px){.dish.has-img{grid-template-columns:72px minmax(0,1fr) auto}.dish-img{width:72px;height:72px}}

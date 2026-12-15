@@ -92,7 +92,8 @@ function dishHtml(g) {
   if (g.zusatzstoffe) tags.push('Zusatzstoffe ' + esc(g.zusatzstoffe));
   if (g.allergene) tags.push('Allergene ' + esc(g.allergene));
   const off = g.verfuegbar === false;
-  return '<div class="dish' + (off ? ' off' : '') + '"><div>' +
+  const thumb = g.bild ? '<img class="dish-img" src="' + esc(g.bild) + '" alt="' + esc(g.bild_alt || g.name) + '" width="96" height="96" loading="lazy" decoding="async">' : '';
+  return '<div class="dish' + (off ? ' off' : '') + (g.bild ? ' has-img' : '') + '">' + thumb + '<div class="dish-body">' +
     '<div class="dish-name">' + esc(g.name) + '</div>' +
     (g.beschreibung ? '<div class="dish-desc">' + esc(g.beschreibung) + '</div>' : '') +
     (tags.length ? '<div class="dish-tags">' + tags.join(' · ') + '</div>' : '') +
