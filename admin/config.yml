@@ -29,6 +29,7 @@ collections:
         fields:
           - { name: stand, label: "Stand der Karte (steht über der Karte)", widget: string, hint: "Zum Beispiel: Stand der Karte: 30.11.2026" }
           - { name: pdf, label: "Karte als PDF zum Herunterladen", widget: file, required: false, media_folder: "assets", public_folder: "assets", hint: "Die Datei hinter dem Link 'Karte als PDF herunterladen'. Ändert sich die Karte, hier die neue PDF hochladen. Die Webseite ändert die PDF nicht selbst." }
+          - { name: bildrahmen, label: "Bildrahmen bei jedem Gericht und Getränk anzeigen", widget: boolean, default: true, hint: "An: Jeder Eintrag hat einen Rahmen für ein Foto, auch wenn noch keins hochgeladen ist (dann steht 'Foto' im gestrichelten Rahmen). Aus: Nur Einträge mit Foto zeigen einen Rahmen." }
           - { name: bereiche, label: "Bereiche", widget: hidden }
           - name: kategorien
             label: "Kategorien"
@@ -72,6 +73,7 @@ collections:
                       - { name: preis, label: "Preis in Euro (z. B. 12,90)", widget: string, pattern: ['^[0-9]+(,[0-9]{1,2})?$', "Bitte nur Zahlen mit Komma, z. B. 12,90"] }
                   - { name: bild, label: "Kleines Foto (optional)", widget: image, required: false, hint: "Quadratisch oder Querformat, 600 Pixel reichen. Es wird als kleines Bild neben dem Namen gezeigt." }
                   - { name: bild_alt, label: "Bildbeschreibung (optional, z. B. Burger mit Pommes)", widget: string, required: false }
+                  - { name: rahmen, label: "Bildrahmen bei diesem Eintrag anzeigen", widget: boolean, default: true, required: false, hint: "Aus: Dieser Eintrag zeigt keinen leeren Rahmen (ein hochgeladenes Foto bleibt trotzdem sichtbar)." }
                   - { name: zusatzstoffe, label: "Zusatzstoffe (Zahlen, z. B. 1,3,7)", widget: string, required: false }
                   - { name: allergene, label: "Allergene (Buchstaben, z. B. A,C,G)", widget: string, required: false }
                   - { name: gruppe, label: "Zwischenüberschrift (optional, z. B. Scotch Whisky)", widget: string, required: false, hint: "Gerichte mit gleicher Zwischenüberschrift müssen direkt untereinander stehen." }
