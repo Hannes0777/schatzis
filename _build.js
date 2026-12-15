@@ -146,6 +146,9 @@ const legendeHtml = '<div class="legend-cols"><div><h3>Allergene</h3><ul>' +
   (karte.legende.zusatzstoffe || []).map((a) => '<li><b>' + esc(a.nummer) + '</b> ' + esc(a.text) + '</li>').join('') + '</ul></div></div>' +
   (karte.legende.hinweis ? '<p>' + esc(karte.legende.hinweis) + '</p>' : '');
 
+const nachweis = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content/bildnachweis.json'), 'utf8')); } catch (e) { return []; } })();
+const bildnachweisHtml = nachweis.length ? '<h3>Bildnachweis (Demo-Symbolfotos)</h3><p>Die kleinen Gerichtefotos sind Platzhalter aus Wikimedia Commons und zeigen nicht die Speisen des Restaurants. Im Echtbetrieb werden sie durch eigene Fotos ersetzt.</p><ul class="credits">' + nachweis.map((n) => '<li><a href="' + esc(n.quelle) + '" rel="noopener">' + esc(n.titel) + '</a>, ' + esc(n.autor) + ', ' + esc(n.lizenz) + '</li>').join('') + '</ul>' : '';
+
 /* ---------- Strukturierte Daten ---------- */
 const DAYS_EN = { Montag: 'Monday', Dienstag: 'Tuesday', Mittwoch: 'Wednesday', Donnerstag: 'Thursday', Freitag: 'Friday', Samstag: 'Saturday', Sonntag: 'Sunday' };
 const jsonld = {
@@ -179,7 +182,7 @@ for (const k of Object.keys(start)) if (typeof start[k] === 'string') vars['s.' 
 vars['aktionen.titel'] = aktionen.titel;
 vars['s.willkommen_html'] = para(start.willkommen_text);
 const raw = {
-  bannerHtml, aktionenHtml, galerie, hoursHtml, hoursJson, auszugHtml: auszugHtml(), karteFullHtml: karteFullHtml(), bereicheTabs, legendeHtml,
+  bannerHtml, aktionenHtml, galerie, hoursHtml, hoursJson, auszugHtml: auszugHtml(), karteFullHtml: karteFullHtml(), bereicheTabs, legendeHtml, bildnachweisHtml,
   jsonld: JSON.stringify(jsonld, null, 2),
 };
 

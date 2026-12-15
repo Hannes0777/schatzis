@@ -37,7 +37,10 @@
           "zusatzstoffe": "",
           "allergene": "A,C,G",
           "verfuegbar": true,
-          "auszug": "Fingerfood"
+          "auszug": "Fingerfood",
+          "bild": "assets/img/demo/bruschetta.webp",
+          "bild_alt": "Symbolfoto: Bruschetta",
+          "bild_symbol": true
         },
         {
           "name": "Mozzarellasticks",
@@ -64,7 +67,10 @@
           ],
           "zusatzstoffe": "1,3,6,7",
           "allergene": "A,C,G",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/taquitos.webp",
+          "bild_alt": "Symbolfoto: Taquitos de Pavo",
+          "bild_symbol": true
         },
         {
           "name": "Chicken Nuggets",
@@ -77,7 +83,10 @@
           ],
           "zusatzstoffe": "1,6,7",
           "allergene": "A,C,G,H,I,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/nuggets.webp",
+          "bild_alt": "Symbolfoto: Chicken Nuggets",
+          "bild_symbol": true
         },
         {
           "name": "BBQ Chicken Wings",
@@ -91,7 +100,10 @@
           "zusatzstoffe": "6,7",
           "allergene": "A,C,G,H,I,J",
           "verfuegbar": true,
-          "auszug": "Fingerfood"
+          "auszug": "Fingerfood",
+          "bild": "assets/img/demo/wings.webp",
+          "bild_alt": "Symbolfoto: BBQ Chicken Wings",
+          "bild_symbol": true
         },
         {
           "name": "Western Potatoes / Pommes / Süßkartoffelpommes",
@@ -104,7 +116,10 @@
           ],
           "zusatzstoffe": "1,2,6,7",
           "allergene": "A,C,G,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/suesskartoffel.webp",
+          "bild_alt": "Symbolfoto: Western Potatoes / Pommes / Süßkartoffelpommes",
+          "bild_symbol": true
         },
         {
           "name": "Appetizer Selection",
@@ -152,7 +167,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "A,G,C",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/kuerbissuppe.webp",
+          "bild_alt": "Symbolfoto: Kürbissuppe",
+          "bild_symbol": true
         },
         {
           "name": "Tomatencremesuppe",
@@ -187,7 +205,10 @@
           "zusatzstoffe": "2",
           "allergene": "A,C,D,G,J",
           "verfuegbar": true,
-          "auszug": "Salads"
+          "auszug": "Salads",
+          "bild": "assets/img/demo/caesar.webp",
+          "bild_alt": "Symbolfoto: Caesar's Salad",
+          "bild_symbol": true
         },
         {
           "name": "… mit gebratener Hähnchenbrust",
@@ -240,7 +261,10 @@
           "zusatzstoffe": "2,3,4",
           "allergene": "A,C,L",
           "verfuegbar": true,
-          "auszug": "Salads"
+          "auszug": "Salads",
+          "bild": "assets/img/demo/chefsalad.webp",
+          "bild_alt": "Symbolfoto: Chef Salad",
+          "bild_symbol": true
         },
         {
           "name": "Cobb Salad",
@@ -254,7 +278,10 @@
           "zusatzstoffe": "2,3,6",
           "allergene": "A,C,G,H,I,J",
           "verfuegbar": true,
-          "auszug": "Salads"
+          "auszug": "Salads",
+          "bild": "assets/img/demo/cobb.webp",
+          "bild_alt": "Symbolfoto: Cobb Salad",
+          "bild_symbol": true
         },
         {
           "name": "Jamaica Salad",
@@ -380,7 +407,10 @@
           "zusatzstoffe": "",
           "allergene": "",
           "verfuegbar": true,
-          "auszug": "Steaks & Burger"
+          "auszug": "Steaks & Burger",
+          "bild": "assets/img/demo/filet.webp",
+          "bild_alt": "Symbolfoto: Filet Mignon",
+          "bild_symbol": true
         },
         {
           "name": "Rib Eye Steak",
@@ -420,7 +450,10 @@
           "zusatzstoffe": "1,3,6,7",
           "allergene": "A,F,G,K,J",
           "verfuegbar": true,
-          "auszug": "Steaks & Burger"
+          "auszug": "Steaks & Burger",
+          "bild": "assets/img/demo/hamburger.webp",
+          "bild_alt": "Symbolfoto: Classic Hamburger",
+          "bild_symbol": true
         },
         {
           "name": "Cheeseburger",
@@ -433,7 +466,10 @@
           ],
           "zusatzstoffe": "1,3,6,7",
           "allergene": "A,F,G,K,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/cheeseburger.webp",
+          "bild_alt": "Symbolfoto: Cheeseburger",
+          "bild_symbol": true
         },
         {
           "name": "Bacon & Cheeseburger",
@@ -446,7 +482,10 @@
           ],
           "zusatzstoffe": "1,3,6,7",
           "allergene": "A,F,G,K,J,L",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/cheeseburger.webp",
+          "bild_alt": "Symbolfoto: Bacon & Cheeseburger",
+          "bild_symbol": true
         },
         {
           "name": "Chickenburger",
@@ -567,7 +606,10 @@
           ],
           "zusatzstoffe": "2,6,7",
           "allergene": "A,B,C,D,F,G,H,I,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/wok.webp",
+          "bild_alt": "Symbolfoto: Wokgemüse",
+          "bild_symbol": true
         },
         {
           "name": "Tiger Prawns",
@@ -580,7 +622,10 @@
           ],
           "zusatzstoffe": "2,6,7",
           "allergene": "A,B,C,D,F,G,H,I,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/prawns.webp",
+          "bild_alt": "Symbolfoto: Tiger Prawns",
+          "bild_symbol": true
         },
         {
           "name": "Thai Chicken Pasta",
@@ -632,7 +677,10 @@
           ],
           "zusatzstoffe": "1,2,3,6,7",
           "allergene": "A,C,G,H,I,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/quesadilla.webp",
+          "bild_alt": "Symbolfoto: Quesada de Pollo",
+          "bild_symbol": true
         },
         {
           "name": "Chili Marinated Beef",
@@ -673,7 +721,10 @@
           ],
           "zusatzstoffe": "1,2,6,7",
           "allergene": "A,C,G,J",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/wrap.webp",
+          "bild_alt": "Symbolfoto: Santa Fe Wrap",
+          "bild_symbol": true
         },
         {
           "name": "Texas Ranch Wrap",
@@ -686,7 +737,10 @@
           ],
           "zusatzstoffe": "1,2,6,7",
           "allergene": "A,C,G,J,L",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/wrap.webp",
+          "bild_alt": "Symbolfoto: Texas Ranch Wrap",
+          "bild_symbol": true
         },
         {
           "name": "Tuna Wrap",
@@ -767,7 +821,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/espresso.webp",
+          "bild_alt": "Symbolfoto: Espresso",
+          "bild_symbol": true
         },
         {
           "name": "Espresso doppelt",
@@ -858,7 +915,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/kakao.webp",
+          "bild_alt": "Symbolfoto: Heiße Schokolade",
+          "bild_symbol": true
         },
         {
           "name": "Bailey's Shot",
@@ -1050,7 +1110,10 @@
           ],
           "zusatzstoffe": "1,8",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/cola.webp",
+          "bild_alt": "Symbolfoto: Coca Cola",
+          "bild_symbol": true
         },
         {
           "name": "Coca Cola light / zero",
@@ -1568,7 +1631,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/prosecco.webp",
+          "bild_alt": "Symbolfoto: Prosecco Frizzante",
+          "bild_symbol": true
         },
         {
           "name": "Flasche Prosecco",
@@ -1995,7 +2061,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/margarita.webp",
+          "bild_alt": "Symbolfoto: Margarita",
+          "bild_symbol": true
         },
         {
           "name": "Daiquiri",
@@ -2021,7 +2090,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/bloodymary.webp",
+          "bild_alt": "Symbolfoto: Bloody Mary",
+          "bild_symbol": true
         },
         {
           "name": "White Lady",
@@ -2047,7 +2119,10 @@
           ],
           "zusatzstoffe": "1",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/cosmopolitan.webp",
+          "bild_alt": "Symbolfoto: Cosmopolitan",
+          "bild_symbol": true
         },
         {
           "name": "Lillet",
@@ -2086,7 +2161,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/aperolspritz.webp",
+          "bild_alt": "Symbolfoto: Aperol Spritz",
+          "bild_symbol": true
         },
         {
           "name": "Martini Royal",
@@ -2272,7 +2350,10 @@
           ],
           "zusatzstoffe": "1,2,8",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/longisland.webp",
+          "bild_alt": "Symbolfoto: Long Island Iced Tea",
+          "bild_symbol": true
         },
         {
           "name": "Mai Tai",
@@ -2345,7 +2426,10 @@
           ],
           "zusatzstoffe": "1,8",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/blackrussian.webp",
+          "bild_alt": "Symbolfoto: Black Russian",
+          "bild_symbol": true
         },
         {
           "name": "Espresso Martini",
@@ -2358,7 +2442,10 @@
           ],
           "zusatzstoffe": "1,8",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/espressomartini.webp",
+          "bild_alt": "Symbolfoto: Espresso Martini",
+          "bild_symbol": true
         },
         {
           "name": "Orgasmus",
@@ -2444,7 +2531,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/sour.webp",
+          "bild_alt": "Symbolfoto: Vodka Sour",
+          "bild_symbol": true
         },
         {
           "name": "Bourbon Sour",
@@ -2457,7 +2547,10 @@
           ],
           "zusatzstoffe": "",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/sour.webp",
+          "bild_alt": "Symbolfoto: Bourbon Sour",
+          "bild_symbol": true
         },
         {
           "name": "Southern Sour",
@@ -2577,7 +2670,10 @@
           ],
           "zusatzstoffe": "2",
           "allergene": "",
-          "verfuegbar": true
+          "verfuegbar": true,
+          "bild": "assets/img/demo/caipirinha.webp",
+          "bild_alt": "Symbolfoto: Caipirinha",
+          "bild_symbol": true
         },
         {
           "name": "Caipirówka",
@@ -2617,7 +2713,10 @@
           "zusatzstoffe": "2",
           "allergene": "",
           "verfuegbar": true,
-          "auszug": "Cocktails"
+          "auszug": "Cocktails",
+          "bild": "assets/img/demo/mojito.webp",
+          "bild_alt": "Symbolfoto: Mojito",
+          "bild_symbol": true
         },
         {
           "name": "Raspberry Mojito",
@@ -2683,7 +2782,10 @@
           "zusatzstoffe": "1",
           "allergene": "",
           "verfuegbar": true,
-          "auszug": "Cocktails"
+          "auszug": "Cocktails",
+          "bild": "assets/img/demo/tequilasunrise.webp",
+          "bild_alt": "Symbolfoto: Tequila Sunrise",
+          "bild_symbol": true
         }
       ]
     },
