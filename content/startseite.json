@@ -18,8 +18,8 @@
     { "bild": "assets/img/dessert-schokolade.webp", "alt": "Schokoladendessert mit Eis, Brownie, Erdbeeren und Sahne" },
     { "bild": "assets/img/gedeckte-tische.webp", "alt": "Gedeckte Tische mit Servietten im Restaurant" }
   ],
-  "karte_titel": "Speisekarte",
-  "karte_text": "Ein Auszug. Die ganze Speise- und Getränkekarte gibt es auf der Speisekarten-Seite.",
+  "karte_titel": "Ein Blick in unsere Karte",
+  "karte_text": "Das ist nur ein kleiner Ausschnitt. Auf der ganzen Karte warten noch viel mehr Burger, Salate, Specials, Cocktails und Whiskeys.",
   "auszug_reiter": ["Steaks & Burger", "Fingerfood", "Cocktails", "Salads"],
   "reservieren_titel": "Tisch reservieren",
   "reservieren_text": "Bitte reservieren Sie mindestens 24 Stunden vor Ihrem Besuch. Für den Kino-Montag einfach das Häkchen setzen.",

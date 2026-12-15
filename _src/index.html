@@ -52,7 +52,10 @@
   <div id="auszug">
 {{{auszugHtml}}}
   </div>
-  <a class="more" href="speisekarte.html">Ganze Speise- &amp; Getränkekarte ansehen →</a>
+  <div class="karte-more">
+    <p><strong>Das war nur ein Auszug.</strong> Die ganze Karte hat {{kartenAnzahl}} Gerichte und Getränke in {{kartenKategorien}} Kategorien, von Steaks über Cocktails bis Whiskey.</p>
+    <div class="btn-row"><a class="btn btn-red" href="speisekarte.html">Ganze Speise- &amp; Getränkekarte ansehen</a><a class="btn btn-line" href="{{pdf}}" download>Karte als PDF</a></div>
+  </div>
 </section>
 
 <div class="checker" aria-hidden="true"></div>

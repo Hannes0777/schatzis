@@ -278,3 +278,7 @@ h1,h2,h3{margin:0}
   .desk .bereich-band{display:none}
   .desk [data-bereich]:not(.act):not(.desk-tabs){display:none}
 }
+
+.karte-more{margin-top:32px;padding:22px 24px;border:2px dashed var(--ink);border-radius:14px;background:rgba(255,255,255,.5)}
+.karte-more p{margin:0;max-width:60ch}
+.karte-more .btn-row{margin-top:16px}
