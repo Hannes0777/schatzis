@@ -71,13 +71,14 @@
     <!-- DEMO: Die Anfrage geht an den Cloudflare Worker "contact-form-schatzis" (Workers/contact-form-workers/schatzis).
          Die Empfänger-Adresse steht NICHT hier, sondern im Worker-Secret TO_EMAIL (aktuell webdesignehmann@gmail.com).
          Beim Livegang dort auf die Adresse des Restaurants umstellen: echo -n "info@schatzis.de" | npx wrangler secret put TO_EMAIL -->
-    <form class="form" id="contact-form" action="{{formWorker}}" method="post" novalidate data-endpoint="{{formWorker}}">
+    <form class="form" id="contact-form" action="{{formWorker}}" method="post" novalidate data-endpoint="{{formWorker}}" data-hours="{{{hoursJson}}}">
       <label class="field">Name<input type="text" name="name" autocomplete="name" required><span class="err" aria-live="polite"></span></label>
       <label class="field">Telefon<input type="tel" name="telefon" autocomplete="tel" required><span class="err" aria-live="polite"></span></label>
       <label class="field">Datum<input type="date" name="datum" required><span class="err" aria-live="polite"></span></label>
-      <label class="field">Uhrzeit<input type="time" name="uhrzeit" required><span class="err" aria-live="polite"></span></label>
+      <label class="field">Uhrzeit<select name="uhrzeit" required><option value="">Erst Datum wählen</option></select><span class="err" aria-live="polite"></span></label>
       <label class="field">Personen<input type="number" name="personen" min="1" max="30" inputmode="numeric" required><span class="err" aria-live="polite"></span></label>
       <label class="field">E-Mail<input type="email" name="email" autocomplete="email" required><span class="err" aria-live="polite"></span></label>
+      <label class="field wide">Nachricht (optional)<textarea name="nachricht" rows="3" maxlength="500" placeholder="Zum Beispiel: Kinderstuhl, Geburtstag, Allergie, Terrasse"></textarea><span class="err" aria-live="polite"></span></label>
       <label class="check"><input type="checkbox" name="kinomontag" value="ja"><span>Kino-Montag: Gratis-Kinokarte dazu<small>Nur montags. Bestellung bis 19 Uhr, Speisen ab 19 € pro Person.</small></span></label>
       <label class="check"><input type="checkbox" name="datenschutz" value="ja" required><span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden.</span></label>
       <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>

@@ -284,3 +284,8 @@ h1,h2,h3{margin:0}
 .karte-more .btn-row{margin-top:16px}
 
 .dish-img.ph{display:flex;align-items:center;justify-content:center;border:2px dashed rgba(31,26,23,.35);background:transparent;color:rgba(31,26,23,.45);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+
+.form textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:2px solid var(--ink);border-radius:10px;background:#fff;resize:vertical}
+.form select{width:100%;font:inherit;font-size:16px;padding:12px;border:2px solid var(--ink);border-radius:10px;background:#fff}
+.form .field.wide{grid-column:1/-1}
+.field select[aria-invalid="true"]{border-color:var(--red);background:#FFF1F1}

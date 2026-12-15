@@ -143,6 +143,24 @@
     var tmrStr = tmr.getFullYear() + '-' + pad(tmr.getMonth() + 1) + '-' + pad(tmr.getDate());
     if (dateInput) dateInput.min = tmrStr;
 
+    /* Uhrzeiten nur innerhalb der Öffnungszeiten des gewählten Tages (Takt 30 Min., letzte Reservierung 1 Std. vor Schluss) */
+    var hours = []; try { hours = JSON.parse(form.getAttribute('data-hours')) || []; } catch (e) {}
+    var DN = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+    var timeSel = form.elements.uhrzeit;
+    var toMin = function (s) { var p = String(s || '').split(':'); return p.length < 2 ? NaN : (+p[0]) * 60 + (+p[1]); };
+    var fillTimes = function () {
+      var v = dateInput && dateInput.value, opts = '';
+      if (!v) { timeSel.innerHTML = '<option value="">Erst Datum wählen</option>'; return; }
+      var name = DN[new Date(v + 'T12:00:00').getDay()], d = null;
+      hours.forEach(function (x) { if (x.tag === name) d = x; });
+      var a = d ? toMin(d.von) : NaN, z = d ? toMin(d.bis) : NaN;
+      if (isNaN(a) || isNaN(z)) { timeSel.innerHTML = '<option value="">An diesem Tag geschlossen</option>'; return; }
+      opts = '<option value="">Uhrzeit wählen</option>';
+      for (var m = a; m <= z - 60; m += 30) { var t = pad(Math.floor(m / 60) % 24) + ':' + pad(m % 60); opts += '<option value="' + t + '">' + t + ' Uhr</option>'; }
+      timeSel.innerHTML = opts;
+    };
+    if (dateInput && timeSel) { dateInput.addEventListener('change', fillTimes); dateInput.addEventListener('input', fillTimes); }
+
     var setErr = function (input, text) {
       var wrap = input.closest('.field') || input.closest('.check');
       var out = wrap && wrap.querySelector('.err');
@@ -185,14 +203,14 @@
         data[el.name] = el.value;
       });
       if (data.kinomontag && new Date(data.datum + 'T12:00:00').getDay() !== 1) {
-        data.nachricht = 'Hinweis: Kino-Montag angekreuzt, aber das Datum ist kein Montag.';
+        data.nachricht = ((data.nachricht ? data.nachricht + '\n\n' : '') + 'Hinweis: Kino-Montag angekreuzt, aber das Datum ist kein Montag.');
       }
       btn.disabled = true; btn.textContent = 'Wird gesendet …';
       fetch(form.getAttribute('data-endpoint'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
           if (res.ok && res.j.ok) {
-            form.reset();
+            form.reset(); fillTimes();
             showMsg('ok', 'Danke! Ihre Reservierungsanfrage ist bei uns angekommen. Wir melden uns bei Ihnen, sobald der Tisch bestätigt ist.');
           } else {
             showMsg('bad', (res.j && res.j.error) || 'Das Senden hat leider nicht geklappt. Bitte rufen Sie uns kurz an.');
