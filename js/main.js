@@ -57,13 +57,30 @@
     };
     var spy = function () {
       ticking = false;
-      var bar = catbar.closest('.bereiche'), line = bar.getBoundingClientRect().bottom + 24, idx = 0;
-      secs.forEach(function (s, k) { if (s && s.getBoundingClientRect().top <= line) idx = k; });
+      var bar = catbar.closest('.bereiche'), line = bar.getBoundingClientRect().bottom + 24, idx = -1;
+      secs.forEach(function (s, k) { if (s && s.offsetParent !== null) { if (idx < 0) idx = k; if (s.getBoundingClientRect().top <= line) idx = k; } });
       setActive(idx);
     };
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
     window.addEventListener('resize', spy);
     spy();
+  }
+
+  /* PC: Bereiche als Tabs, nur die Kategorien des gewählten Bereichs zeigen */
+  var dt = document.getElementById('deskTabs');
+  if (dt) {
+    var dbtn = Array.prototype.slice.call(dt.querySelectorAll('[data-desk]'));
+    var showB = function (id, hashCat) {
+      document.body.classList.add('desk');
+      dbtn.forEach(function (b) { var on = b.getAttribute('data-desk') === id; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      document.querySelectorAll('[data-bereich]').forEach(function (e) { if (e.id !== 'deskTabs') e.classList.toggle('act', e.getAttribute('data-bereich') === id); });
+    };
+    dbtn.forEach(function (b) { b.addEventListener('click', function () { showB(b.getAttribute('data-desk')); window.scrollTo({ top: 0 }); }); });
+    var first = dbtn.length ? dbtn[0].getAttribute('data-desk') : null;
+    var fromHash = function () { var t = location.hash && document.getElementById(location.hash.slice(1)); return t && t.getAttribute('data-bereich') || first; };
+    if (first) showB(fromHash());
+    window.addEventListener('hashchange', function () { var b = fromHash(); if (b) showB(b); });
+    catbar && catbar.addEventListener('click', function () { });
   }
 
   /* Pfeil nach oben */

@@ -268,3 +268,13 @@ h1,h2,h3{margin:0}
 @media (min-width:1024px){
   .catbar{flex-wrap:wrap;overflow:visible;cursor:auto!important;gap:8px 8px;padding:6px 0 8px}
 }
+
+/* Am PC: oben die Bereiche (Speisen, Getränke, ...), darunter nur deren Kategorien */
+.desk-tabs{display:none}
+@media (min-width:1024px){
+  .desk-tabs{display:flex;gap:10px;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid rgba(31,26,23,.2)}
+  .desk-tabs .chip{font:inherit;font-weight:700;font-size:16px;padding:9px 22px;cursor:pointer;background:transparent;color:var(--ink,#1F1A17);border:2px solid var(--ink,#1F1A17);border-radius:999px}
+  .desk-tabs .chip.on{background:#B0102A;border-color:#B0102A;color:#fff}
+  .desk .bereich-band{display:none}
+  .desk [data-bereich]:not(.act):not(.desk-tabs){display:none}
+}

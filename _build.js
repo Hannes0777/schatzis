@@ -110,9 +110,9 @@ function karteFullHtml() {
     if (c.bereich !== last) {
       last = c.bereich;
       const b = (karte.bereiche || []).find((x) => x.id === c.bereich);
-      html += '<div class="bereich-band" id="bereich-' + esc(c.bereich) + '"><span>' + esc(b ? b.name : c.bereich) + '</span></div>';
+      html += '<div class="bereich-band" data-bereich="' + esc(c.bereich) + '" id="bereich-' + esc(c.bereich) + '"><span>' + esc(b ? b.name : c.bereich) + '</span></div>';
     }
-    html += '<section class="cat" id="' + esc(c.id) + '" aria-labelledby="h-' + esc(c.id) + '"><h2 id="h-' + esc(c.id) + '">' + esc(c.name) + '</h2>';
+    html += '<section class="cat" data-bereich="' + esc(c.bereich) + '" id="' + esc(c.id) + '" aria-labelledby="h-' + esc(c.id) + '"><h2 id="h-' + esc(c.id) + '">' + esc(c.name) + '</h2>';
     if (c.hinweis) html += '<p class="hint">' + esc(c.hinweis) + '</p>';
     let grp = null;
     html += '<div class="dishes">';
@@ -126,7 +126,8 @@ function karteFullHtml() {
     return (html + '</div></section>').replace(/<div class="dishes"><\/div>/g, '');
   }).join('\n');
 }
-const bereicheTabs = kategorien.map((c) => '<a class="chip" href="#' + esc(c.id) + '" data-cat="' + esc(c.id) + '">' + esc(c.name) + '</a>').join('');
+const deskTabs = (karte.bereiche || []).filter((x) => kategorien.some((c) => c.bereich === x.id)).map((x) => '<button type="button" class="chip" data-desk="' + esc(x.id) + '">' + esc(x.name) + '</button>').join('');
+const bereicheTabs = kategorien.map((c) => '<a class="chip" data-bereich="' + esc(c.bereich) + '" href="#' + esc(c.id) + '" data-cat="' + esc(c.id) + '">' + esc(c.name) + '</a>').join('');
 
 function auszugHtml() {
   const reiter = start.auszug_reiter || [];
@@ -182,7 +183,7 @@ for (const k of Object.keys(start)) if (typeof start[k] === 'string') vars['s.' 
 vars['aktionen.titel'] = aktionen.titel;
 vars['s.willkommen_html'] = para(start.willkommen_text);
 const raw = {
-  bannerHtml, aktionenHtml, galerie, hoursHtml, hoursJson, auszugHtml: auszugHtml(), karteFullHtml: karteFullHtml(), bereicheTabs, legendeHtml, bildnachweisHtml,
+  bannerHtml, aktionenHtml, galerie, hoursHtml, hoursJson, auszugHtml: auszugHtml(), karteFullHtml: karteFullHtml(), bereicheTabs, deskTabs, legendeHtml, bildnachweisHtml,
   jsonld: JSON.stringify(jsonld, null, 2),
 };
 
