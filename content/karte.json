@@ -1,5 +1,6 @@
 {
   "stand": "Stand der Karte: 30.11.2026",
+  "pdf": "assets/schatzis-karte.pdf",
   "bereiche": [
     {
       "id": "speisen",

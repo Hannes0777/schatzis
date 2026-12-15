@@ -177,7 +177,7 @@ const vars = {
   'kontakt.telefon': kontakt.telefon, 'kontakt.email': kontakt.email, 'kontakt.lage': kontakt.lage,
   'kontakt.parken': kontakt.parken, 'kontakt.bus': kontakt.bus, 'kontakt.zahlung': kontakt.zahlung, 'kontakt.facebook': kontakt.facebook,
   telHref, telCompact, mapsQuery, formWorker: FORM_WORKER, site: SITE,
-  stand: karte.stand || '',
+  stand: karte.stand || '', pdf: karte.pdf || 'assets/schatzis-karte.pdf',
 };
 for (const k of Object.keys(start)) if (typeof start[k] === 'string') vars['s.' + k] = start[k];
 vars['aktionen.titel'] = aktionen.titel;

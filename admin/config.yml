@@ -28,6 +28,7 @@ collections:
         description: "Alle Gerichte und Getränke. Oben die Kategorie suchen, aufklappen, Gericht ändern. Neue Gerichte unten in der Kategorie mit 'Gericht hinzufügen'."
         fields:
           - { name: stand, label: "Stand der Karte (steht über der Karte)", widget: string, hint: "Zum Beispiel: Stand der Karte: 30.11.2026" }
+          - { name: pdf, label: "Karte als PDF zum Herunterladen", widget: file, required: false, media_folder: "assets", public_folder: "assets", hint: "Die Datei hinter dem Link 'Karte als PDF herunterladen'. Ändert sich die Karte, hier die neue PDF hochladen. Die Webseite ändert die PDF nicht selbst." }
           - { name: bereiche, label: "Bereiche", widget: hidden }
           - name: kategorien
             label: "Kategorien"
