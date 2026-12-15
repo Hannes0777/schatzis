@@ -10,6 +10,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const BUILD_V = Date.now().toString(36);
 const ROOT = __dirname;
 const SITE = 'https://hannes0777.github.io/schatzis/'; // beim Livegang auf die echte Domain ändern (auch in sitemap.xml, robots.txt)
 const FORM_WORKER = 'https://contact-form-schatzis.ehmann-hannes07.workers.dev';
@@ -206,7 +207,7 @@ function head(m) {
     '<meta name="twitter:card" content="summary_large_image">\n' +
     '<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">\n' +
     '<link rel="preload" href="css/fonts/lobster-latin.woff2" as="font" type="font/woff2" crossorigin>\n' +
-    '<link rel="stylesheet" href="css/fonts.css">\n<link rel="stylesheet" href="css/style.css">';
+    '<link rel="stylesheet" href="css/fonts.css">\n<link rel="stylesheet" href="css/style.css?v=' + BUILD_V + '">';
 }
 function header(m) {
   const cur = (f) => (m.file === f ? ' aria-current="page"' : '');
@@ -227,7 +228,7 @@ function footer() {
     '<a href="https://www.webdesign-ehmann.de" target="_blank" rel="noopener">Erstellt von Webdesign Ehmann</a></div>' +
     '<div class="foot-copy">© 2026 Schatzi\'s Backnang</div></div></footer>\n' +
     '<a class="call-fab" href="tel:{{telHref}}" aria-label="Schatzi\'s anrufen: {{kontakt.telefon}}">' + phoneSvg + 'Anrufen</a>\n' +
-    '<button class="to-top" type="button" aria-label="Nach oben" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z"/></svg></button>\n<script src="js/main.js" defer></script>';
+    '<button class="to-top" type="button" aria-label="Nach oben" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z"/></svg></button>\n<script src="js/main.js?v=' + BUILD_V + '" defer></script>';
 }
 
 function render(tpl) {
